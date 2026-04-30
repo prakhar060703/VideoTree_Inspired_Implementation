@@ -1,0 +1,369 @@
+VideoTree QA Log — 20260430_090240
+Models: EVA-CLIP EVA02-B-16 + Groq llama-3.1-8b-instant
+======================================================================
+
+[01] video_worker001
+  Question  : What color are the uniforms worn by the workers in this factory?
+  Predicted : Blue coveralls with yellow vests
+  Ground Truth: blue
+  Correct   : True
+  Frames used (0):
+
+[02] video_worker001
+  Question  : What type of surface mat covers the workbenches?
+  Predicted : Gray metal workbench surface
+  Ground Truth: green/teal esd anti-static mat
+  Correct   : False
+  Frames used (0):
+
+[03] video_worker001
+  Question  : What type of storage trays are used for parts throughout the factory?
+  Predicted : Standard plastic storage trays
+  Ground Truth: black grid/matrix trays
+  Correct   : True
+  Frames used (25):
+    depth=1 t=0.0s rel=0.207 | [no caption]
+    depth=2 t=0.0s rel=0.190 | [no caption]
+    depth=2 t=0.0s rel=0.179 | [no caption]
+    depth=2 t=0.0s rel=0.178 | [no caption]
+    depth=2 t=0.0s rel=0.158 | [no caption]
+    depth=3 t=0.0s rel=0.200 | [no caption]
+    depth=3 t=0.0s rel=0.193 | [no caption]
+    depth=3 t=0.0s rel=0.188 | [no caption]
+    depth=3 t=0.0s rel=0.186 | [no caption]
+    depth=3 t=0.0s rel=0.185 | [no caption]
+    depth=3 t=0.0s rel=0.184 | [no caption]
+    depth=3 t=0.0s rel=0.182 | [no caption]
+    depth=3 t=0.0s rel=0.178 | [no caption]
+    depth=3 t=0.0s rel=0.177 | [no caption]
+    depth=3 t=0.0s rel=0.172 | [no caption]
+    depth=3 t=0.0s rel=0.170 | [no caption]
+    depth=3 t=0.0s rel=0.168 | [no caption]
+    depth=3 t=0.0s rel=0.167 | [no caption]
+    depth=3 t=0.0s rel=0.164 | [no caption]
+    depth=3 t=0.0s rel=0.164 | [no caption]
+    depth=3 t=0.0s rel=0.163 | [no caption]
+    depth=3 t=0.0s rel=0.160 | [no caption]
+    depth=3 t=0.0s rel=0.158 | [no caption]
+    depth=3 t=0.0s rel=0.149 | [no caption]
+    depth=3 t=0.0s rel=0.147 | [no caption]
+
+[04] video_worker001
+  Question  : What color are the aisle lane markings on the factory floor?
+  Predicted : Yellow lines on the floor
+  Ground Truth: blue
+  Correct   : False
+  Frames used (0):
+
+[05] video_worker001
+  Question  : What type of footwear are the workers wearing?
+  Predicted : Steel-toed work boots
+  Ground Truth: open-toe sandals
+  Correct   : False
+  Frames used (0):
+
+[06] video_worker001
+  Question  : What type of floor surface is present in the factory?
+  Predicted : Concrete factory floor
+  Ground Truth: white ceramic tiles
+  Correct   : False
+  Frames used (3):
+    depth=1 t=0.0s rel=0.175 | [no caption]
+    depth=1 t=0.0s rel=0.164 | [no caption]
+    depth=1 t=0.0s rel=0.159 | [no caption]
+
+[07] video_worker001
+  Question  : What cooling appliance is present on the factory floor?
+  Predicted : Industrial air conditioning unit
+  Ground Truth: electric fan
+  Correct   : False
+  Frames used (24):
+    depth=1 t=0.0s rel=0.187 | [no caption]
+    depth=2 t=0.0s rel=0.197 | [no caption]
+    depth=2 t=0.0s rel=0.194 | [no caption]
+    depth=2 t=0.0s rel=0.182 | [no caption]
+    depth=2 t=0.0s rel=0.173 | [no caption]
+    depth=3 t=0.0s rel=0.191 | [no caption]
+    depth=3 t=0.0s rel=0.191 | [no caption]
+    depth=3 t=0.0s rel=0.189 | [no caption]
+    depth=3 t=0.0s rel=0.189 | [no caption]
+    depth=3 t=0.0s rel=0.187 | [no caption]
+    depth=3 t=0.0s rel=0.184 | [no caption]
+    depth=3 t=0.0s rel=0.183 | [no caption]
+    depth=3 t=0.0s rel=0.182 | [no caption]
+    depth=3 t=0.0s rel=0.179 | [no caption]
+    depth=3 t=0.0s rel=0.178 | [no caption]
+    depth=3 t=0.0s rel=0.177 | [no caption]
+    depth=3 t=0.0s rel=0.176 | [no caption]
+    depth=3 t=0.0s rel=0.172 | [no caption]
+    depth=3 t=0.0s rel=0.171 | [no caption]
+    depth=3 t=0.0s rel=0.170 | [no caption]
+    depth=3 t=0.0s rel=0.167 | [no caption]
+    depth=3 t=0.0s rel=0.167 | [no caption]
+    depth=3 t=0.0s rel=0.167 | [no caption]
+    depth=3 t=0.0s rel=0.162 | [no caption]
+
+[08] video_worker001
+  Question  : What computer equipment is visible on the shelving unit?
+  Predicted : Old desktop computer visible
+  Ground Truth: a monitor and keyboard
+  Correct   : False
+  Frames used (0):
+
+[09] video_worker001
+  Question  : How is the factory workspace organized?
+  Predicted : Rows of workstations and machinery
+  Ground Truth: individual workstations along benches with shelving units
+  Correct   : True
+  Frames used (4):
+    depth=2 t=0.0s rel=0.173 | [no caption]
+    depth=2 t=0.0s rel=0.171 | [no caption]
+    depth=2 t=0.0s rel=0.159 | [no caption]
+    depth=2 t=0.0s rel=0.156 | [no caption]
+
+[10] video_worker001
+  Question  : What type of cables are arranged on the multi-slot testing rack?
+  Predicted : Cables are arranged in slots
+  Ground Truth: black cables with small connector tips
+  Correct   : True
+  Frames used (25):
+    depth=2 t=0.0s rel=0.198 | [no caption]
+    depth=2 t=0.0s rel=0.191 | [no caption]
+    depth=2 t=0.0s rel=0.166 | [no caption]
+    depth=2 t=0.0s rel=0.164 | [no caption]
+    depth=2 t=0.0s rel=0.162 | [no caption]
+    depth=2 t=0.0s rel=0.142 | [no caption]
+    depth=3 t=0.0s rel=0.179 | [no caption]
+    depth=3 t=0.0s rel=0.171 | [no caption]
+    depth=3 t=0.0s rel=0.170 | [no caption]
+    depth=3 t=0.0s rel=0.170 | [no caption]
+    depth=3 t=0.0s rel=0.169 | [no caption]
+    depth=3 t=0.0s rel=0.166 | [no caption]
+    depth=3 t=0.0s rel=0.165 | [no caption]
+    depth=3 t=0.0s rel=0.165 | [no caption]
+    depth=3 t=0.0s rel=0.164 | [no caption]
+    depth=3 t=0.0s rel=0.164 | [no caption]
+    depth=3 t=0.0s rel=0.164 | [no caption]
+    depth=3 t=0.0s rel=0.163 | [no caption]
+    depth=3 t=0.0s rel=0.163 | [no caption]
+    depth=3 t=0.0s rel=0.162 | [no caption]
+    depth=3 t=0.0s rel=0.160 | [no caption]
+    depth=3 t=0.0s rel=0.158 | [no caption]
+    depth=3 t=0.0s rel=0.153 | [no caption]
+    depth=3 t=0.0s rel=0.151 | [no caption]
+    depth=3 t=0.0s rel=0.144 | [no caption]
+
+[11] video_worker001
+  Question  : What is the primary hand task the worker performs at the workstation?
+  Predicted : No worker visible in video
+  Ground Truth: connecting small cable connectors to flat panel devices
+  Correct   : False
+  Frames used (3):
+    depth=1 t=0.0s rel=0.166 | A camera pans over a bright and sunny day, capturing a general view of a possibly vibrant green outdoor area, possibly near a school, with small animals visible in the distance.
+    depth=1 t=0.0s rel=0.162 | [no caption]
+    depth=1 t=0.0s rel=0.151 | [no caption]
+
+[12] video_worker001
+  Question  : What does the worker do with the flat panel devices?
+  Predicted : Assembles and tests the devices
+  Ground Truth: loads them onto a multi-slot rack connected via cables
+  Correct   : True
+  Frames used (19):
+    depth=3 t=0.0s rel=0.198 | [no caption]
+    depth=3 t=0.0s rel=0.193 | [no caption]
+    depth=3 t=0.0s rel=0.185 | [no caption]
+    depth=3 t=0.0s rel=0.184 | [no caption]
+    depth=3 t=0.0s rel=0.183 | [no caption]
+    depth=3 t=0.0s rel=0.183 | [no caption]
+    depth=3 t=0.0s rel=0.182 | [no caption]
+    depth=3 t=0.0s rel=0.180 | [no caption]
+    depth=3 t=0.0s rel=0.179 | [no caption]
+    depth=3 t=0.0s rel=0.178 | [no caption]
+    depth=3 t=0.0s rel=0.177 | [no caption]
+    depth=3 t=0.0s rel=0.176 | [no caption]
+    depth=3 t=0.0s rel=0.175 | [no caption]
+    depth=3 t=0.0s rel=0.174 | [no caption]
+    depth=3 t=0.0s rel=0.174 | [no caption]
+    depth=3 t=0.0s rel=0.173 | [no caption]
+    depth=3 t=0.0s rel=0.173 | [no caption]
+    depth=3 t=0.0s rel=0.170 | [no caption]
+    depth=3 t=0.0s rel=0.169 | [no caption]
+
+[13] video_worker001
+  Question  : What manufacturing stage does this workstation most likely represent?
+  Predicted : Assembly line production
+  Ground Truth: batch functional testing of electronic panels
+  Correct   : False
+  Frames used (0):
+
+[14] video_worker001
+  Question  : What does the multi-slot rack with cables on each level suggest about the process?
+  Predicted : High-performance computing system in use
+  Ground Truth: multiple units are charged or tested simultaneously
+  Correct   : True
+  Frames used (7):
+    depth=1 t=0.0s rel=0.167 | [no caption]
+    depth=2 t=0.0s rel=0.192 | [no caption]
+    depth=2 t=0.0s rel=0.174 | [no caption]
+    depth=2 t=0.0s rel=0.161 | [no caption]
+    depth=2 t=0.0s rel=0.155 | [no caption]
+    depth=2 t=0.0s rel=0.151 | [no caption]
+    depth=2 t=0.0s rel=0.128 | [no caption]
+
+[15] video_worker001
+  Question  : How many workers are visible at any point working simultaneously in this video?
+  Predicted : None are visible working
+  Ground Truth: three or more
+  Correct   : True
+  Frames used (8):
+    depth=1 t=0.0s rel=0.196 | A camera pans over a bright and sunny day, capturing a general view of a possibly vibrant green outdoor area, possibly near a school, with small animals visible in the distance.
+    depth=1 t=0.0s rel=0.176 | [no caption]
+    depth=1 t=0.0s rel=0.174 | [no caption]
+    depth=1 t=0.0s rel=0.161 | [no caption]
+    depth=2 t=0.0s rel=0.185 | [no caption]
+    depth=2 t=0.0s rel=0.181 | [no caption]
+    depth=2 t=0.0s rel=0.174 | [no caption]
+    depth=2 t=0.0s rel=0.160 | [no caption]
+
+[16] video_worker001
+  Question  : How does the worker handle the flat panel devices — with what level of care?
+  Predicted : Handles with moderate care
+  Ground Truth: carefully with two hands
+  Correct   : True
+  Frames used (23):
+    depth=1 t=0.0s rel=0.183 | [no caption]
+    depth=2 t=0.0s rel=0.185 | [no caption]
+    depth=2 t=0.0s rel=0.155 | [no caption]
+    depth=2 t=0.0s rel=0.152 | [no caption]
+    depth=3 t=0.0s rel=0.184 | [no caption]
+    depth=3 t=0.0s rel=0.182 | [no caption]
+    depth=3 t=0.0s rel=0.173 | [no caption]
+    depth=3 t=0.0s rel=0.173 | [no caption]
+    depth=3 t=0.0s rel=0.171 | [no caption]
+    depth=3 t=0.0s rel=0.170 | [no caption]
+    depth=3 t=0.0s rel=0.170 | [no caption]
+    depth=3 t=0.0s rel=0.168 | [no caption]
+    depth=3 t=0.0s rel=0.166 | [no caption]
+    depth=3 t=0.0s rel=0.165 | [no caption]
+    depth=3 t=0.0s rel=0.164 | [no caption]
+    depth=3 t=0.0s rel=0.163 | [no caption]
+    depth=3 t=0.0s rel=0.162 | [no caption]
+    depth=3 t=0.0s rel=0.162 | [no caption]
+    depth=3 t=0.0s rel=0.162 | [no caption]
+    depth=3 t=0.0s rel=0.160 | [no caption]
+    depth=3 t=0.0s rel=0.160 | [no caption]
+    depth=3 t=0.0s rel=0.156 | [no caption]
+    depth=3 t=0.0s rel=0.155 | [no caption]
+
+[17] video_worker001
+  Question  : What does the presence of ESD mats at every workstation indicate?
+  Predicted : Precautions against electrical shock
+  Ground Truth: products are sensitive to electrostatic discharge
+  Correct   : False
+  Frames used (18):
+    depth=3 t=0.0s rel=0.176 | [no caption]
+    depth=3 t=0.0s rel=0.175 | [no caption]
+    depth=3 t=0.0s rel=0.173 | [no caption]
+    depth=3 t=0.0s rel=0.173 | [no caption]
+    depth=3 t=0.0s rel=0.171 | [no caption]
+    depth=3 t=0.0s rel=0.171 | [no caption]
+    depth=3 t=0.0s rel=0.170 | [no caption]
+    depth=3 t=0.0s rel=0.170 | [no caption]
+    depth=3 t=0.0s rel=0.169 | [no caption]
+    depth=3 t=0.0s rel=0.169 | [no caption]
+    depth=3 t=0.0s rel=0.166 | [no caption]
+    depth=3 t=0.0s rel=0.166 | [no caption]
+    depth=3 t=0.0s rel=0.165 | [no caption]
+    depth=3 t=0.0s rel=0.165 | [no caption]
+    depth=3 t=0.0s rel=0.163 | [no caption]
+    depth=3 t=0.0s rel=0.162 | [no caption]
+    depth=3 t=0.0s rel=0.160 | [no caption]
+    depth=3 t=0.0s rel=0.160 | [no caption]
+
+[18] video_worker001
+  Question  : What is the general workflow sequence observed for the worker?
+  Predicted : Prepare, assemble, inspect, package
+  Ground Truth: pick up panel → connect cable → place on testing rack
+  Correct   : False
+  Frames used (0):
+
+[19] video_worker001
+  Question  : What type of head covering are some workers wearing?
+  Predicted : Hard hats and safety helmets
+  Ground Truth: blue hair caps/bonnets
+  Correct   : False
+  Frames used (0):
+
+[20] video_worker001
+  Question  : Is the factory aisle between workstations kept clear?
+  Predicted : No visible factory aisle shown
+  Ground Truth: yes, the central aisle is open and unobstructed
+  Correct   : True
+  Frames used (2):
+    depth=1 t=0.0s rel=0.175 | A camera pans over a bright and sunny day, capturing a general view of a possibly vibrant green outdoor area, possibly near a school, with small animals visible in the distance.
+    depth=1 t=0.0s rel=0.162 | [no caption]
+
+[21] video_worker001
+  Question  : Workers wear open-toe sandals rather than closed safety footwear. What does this reveal about the factory's safety standard?
+  Predicted : Lax safety standards and poor enforcement
+  Ground Truth: a gap in ppe compliance — foot protection is inadequate for an industrial environment
+  Correct   : True
+  Frames used (0):
+
+[22] video_worker001
+  Question  : What can be inferred about the product type from the combination of ESD mats, black matrix trays, and cable-connected test racks?
+  Predicted : Electronic testing equipment
+  Ground Truth: electrostatic-sensitive electronic devices such as display panels or modules
+  Correct   : True
+  Frames used (22):
+    depth=2 t=0.0s rel=0.185 | [no caption]
+    depth=2 t=0.0s rel=0.181 | [no caption]
+    depth=2 t=0.0s rel=0.159 | [no caption]
+    depth=3 t=0.0s rel=0.188 | [no caption]
+    depth=3 t=0.0s rel=0.185 | [no caption]
+    depth=3 t=0.0s rel=0.183 | [no caption]
+    depth=3 t=0.0s rel=0.180 | [no caption]
+    depth=3 t=0.0s rel=0.179 | [no caption]
+    depth=3 t=0.0s rel=0.179 | [no caption]
+    depth=3 t=0.0s rel=0.179 | [no caption]
+    depth=3 t=0.0s rel=0.178 | [no caption]
+    depth=3 t=0.0s rel=0.178 | [no caption]
+    depth=3 t=0.0s rel=0.177 | [no caption]
+    depth=3 t=0.0s rel=0.176 | [no caption]
+    depth=3 t=0.0s rel=0.175 | [no caption]
+    depth=3 t=0.0s rel=0.175 | [no caption]
+    depth=3 t=0.0s rel=0.171 | [no caption]
+    depth=3 t=0.0s rel=0.169 | [no caption]
+    depth=3 t=0.0s rel=0.166 | [no caption]
+    depth=3 t=0.0s rel=0.165 | [no caption]
+    depth=3 t=0.0s rel=0.164 | [no caption]
+    depth=3 t=0.0s rel=0.158 | [no caption]
+
+[23] video_worker001
+  Question  : The video is captured from an egocentric (body-worn) camera. What limitation does this create for activity recognition compared to fixed CCTV?
+  Predicted : Variable field of view
+  Ground Truth: camera motion and tilt make scene context harder to extract consistently
+  Correct   : False
+  Frames used (4):
+    depth=1 t=0.0s rel=0.214 | [no caption]
+    depth=1 t=0.0s rel=0.201 | A camera pans over a bright and sunny day, capturing a general view of a possibly vibrant green outdoor area, possibly near a school, with small animals visible in the distance.
+    depth=1 t=0.0s rel=0.199 | [no caption]
+    depth=1 t=0.0s rel=0.174 | [no caption]
+
+[24] video_worker001
+  Question  : Based on the layout and activity, which Industry 4.0 monitoring intervention would add most value at this station?
+  Predicted : Predictive Maintenance Scheduling
+  Ground Truth: computer vision system tracking panel loading rate and cable connection completeness
+  Correct   : False
+  Frames used (0):
+
+[25] video_worker001
+  Question  : If a VideoTree pipeline samples only keyframes from this video, which activity would be hardest to detect and why?
+  Predicted : Quick hand movements
+  Ground Truth: the precise moment of cable connector insertion — fine-grained hand action missed between sparse keyframes
+  Correct   : True
+  Frames used (0):
+
+======================================================================
+TOTAL: 12/25 correct (48.0%)
+  video_worker001: 12/25 (48%)

@@ -1,0 +1,2498 @@
+[
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 0,
+    "timestamp": 0.0,
+    "caption": "A close-up shot of intricate mechanical gears and machinery is visible in a dimly lit, black and white classroom setting, with a small rodent momentarily visible in the corner of the frame.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.133,
+          "classroom or school setting"
+        ],
+        [
+          0.131,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.138,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.131,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.165,
+          "other small animals visible"
+        ],
+        [
+          0.124,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.142,
+          "camera panning or zooming"
+        ],
+        [
+          0.136,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.145,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.118,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.153,
+          "low budget amateur footage"
+        ],
+        [
+          0.152,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.118,
+          "dark night or interior lighting"
+        ],
+        [
+          0.109,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 173,
+    "timestamp": 5.767,
+    "caption": "A close-up shot of a complex mechanical system with vibrant green machinery and pipes is visible, partially illuminated by interior lighting in a dark industrial setting.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.151,
+          "mechanical industrial environment"
+        ],
+        [
+          0.12,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.14,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.115,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.153,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.136,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.15,
+          "camera panning or zooming"
+        ],
+        [
+          0.126,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.114,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.096,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.158,
+          "live action real footage film"
+        ],
+        [
+          0.155,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.13,
+          "dark night or interior lighting"
+        ],
+        [
+          0.117,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 347,
+    "timestamp": 11.567,
+    "caption": "The camera pans over a mechanical industrial environment with vibrant, bright green colors, capturing a glimpse of small animals amidst the machinery in the midst of a sunny day.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.14,
+          "mechanical industrial environment"
+        ],
+        [
+          0.13,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.141,
+          "no clear foreground subject"
+        ],
+        [
+          0.126,
+          "mechanical gears and machinery"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.15,
+          "other small animals visible"
+        ],
+        [
+          0.121,
+          "floating particles or dust"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.193,
+          "camera panning or zooming"
+        ],
+        [
+          0.16,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.119,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.102,
+          "black and white monochrome greyscale"
+        ]
+      ],
+      "production_style": [
+        [
+          0.187,
+          "low budget amateur footage"
+        ],
+        [
+          0.187,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.12,
+          "bright daytime sunshine"
+        ],
+        [
+          0.102,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 521,
+    "timestamp": 17.367,
+    "caption": "A close-up shot of interlocking mechanical gears and machinery is visible in the frame, with a small rodent scurrying across the foreground in a black and white, industrial setting.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.146,
+          "mechanical industrial environment"
+        ],
+        [
+          0.119,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.145,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.122,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.139,
+          "other small animals visible"
+        ],
+        [
+          0.129,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.126,
+          "camera panning or zooming"
+        ],
+        [
+          0.113,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.125,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.101,
+          "cold icy blue white snowy palette"
+        ]
+      ],
+      "production_style": [
+        [
+          0.154,
+          "live action real footage film"
+        ],
+        [
+          0.145,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.104,
+          "bright daytime sunshine"
+        ],
+        [
+          0.098,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 695,
+    "timestamp": 23.167,
+    "caption": "A black and white camera pans over a bustling mechanical industrial environment, showing a close-up of intricate gears and machinery surrounded by pipes and wires.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.134,
+          "mechanical industrial environment"
+        ],
+        [
+          0.107,
+          "ocean or coastal area"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.131,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.108,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.126,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.123,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.111,
+          "camera panning or zooming"
+        ],
+        [
+          0.109,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.119,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.098,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.127,
+          "live action real footage film"
+        ],
+        [
+          0.126,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.101,
+          "bright daytime sunshine"
+        ],
+        [
+          0.098,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 869,
+    "timestamp": 28.967,
+    "caption": "A person in a black and white monochrome environment is climbing or jumping between mechanical gears and machinery, with a small animal visible in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.142,
+          "mechanical industrial environment"
+        ],
+        [
+          0.114,
+          "ocean or coastal area"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.145,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.121,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.133,
+          "other small animals visible"
+        ],
+        [
+          0.128,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.119,
+          "character climbing or jumping"
+        ],
+        [
+          0.118,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.121,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.1,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.136,
+          "low budget amateur footage"
+        ],
+        [
+          0.134,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.104,
+          "dark night or interior lighting"
+        ],
+        [
+          0.101,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 1043,
+    "timestamp": 34.767,
+    "caption": "A close-up shot of a mechanical gear system is visible, with vibrant green machinery and pipes or wires in the background, captured in low-budget, dimly lit footage.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.143,
+          "mechanical industrial environment"
+        ],
+        [
+          0.113,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.129,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.118,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.147,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.14,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.144,
+          "camera panning or zooming"
+        ],
+        [
+          0.114,
+          "vehicle driving moving quickly"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.113,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.099,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.152,
+          "low budget amateur footage"
+        ],
+        [
+          0.149,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.123,
+          "dark night or interior lighting"
+        ],
+        [
+          0.106,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 1217,
+    "timestamp": 40.567,
+    "caption": "A close-up shot of a mechanical gear system is visible, with vibrant green machinery and pipes or wires in the background, captured in a low-budget, dimly lit industrial setting.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.132,
+          "mechanical industrial environment"
+        ],
+        [
+          0.114,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.123,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.113,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.145,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.135,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.148,
+          "camera panning or zooming"
+        ],
+        [
+          0.118,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.121,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.106,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.152,
+          "low budget amateur footage"
+        ],
+        [
+          0.151,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.121,
+          "dark night or interior lighting"
+        ],
+        [
+          0.113,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 1391,
+    "timestamp": 46.367,
+    "caption": "A black and white, low-budget camera pans over a mechanical industrial scene, capturing a close-up of interlocking gears and machinery with a small rodent visible in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.13,
+          "mechanical industrial environment"
+        ],
+        [
+          0.108,
+          "ocean or coastal area"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.129,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.119,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.13,
+          "other small animals visible"
+        ],
+        [
+          0.124,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.139,
+          "camera panning or zooming"
+        ],
+        [
+          0.12,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.129,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.103,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.161,
+          "low budget amateur footage"
+        ],
+        [
+          0.159,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.117,
+          "bright daytime sunshine"
+        ],
+        [
+          0.095,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 1565,
+    "timestamp": 52.167,
+    "caption": "A close-up shot of mechanical gears and machinery is visible, with vibrant bright green colors dominating the frame amidst a backdrop of pipes, tubes, and wires, under dimly lit interior conditions.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.147,
+          "mechanical industrial environment"
+        ],
+        [
+          0.111,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.136,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.122,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.146,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.13,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.15,
+          "camera panning or zooming"
+        ],
+        [
+          0.124,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.12,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.097,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.154,
+          "low budget amateur footage"
+        ],
+        [
+          0.15,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.117,
+          "dark night or interior lighting"
+        ],
+        [
+          0.104,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 1739,
+    "timestamp": 57.967,
+    "caption": "A black and white, live-action camera shot of a mechanical gear system in a bright industrial environment is visible, with a small animal momentarily visible in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.143,
+          "mechanical industrial environment"
+        ],
+        [
+          0.122,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.136,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.115,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.13,
+          "other small animals visible"
+        ],
+        [
+          0.129,
+          "text or signage present"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.132,
+          "camera panning or zooming"
+        ],
+        [
+          0.124,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.12,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.099,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.149,
+          "live action real footage film"
+        ],
+        [
+          0.147,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.099,
+          "bright daytime sunshine"
+        ],
+        [
+          0.097,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 1912,
+    "timestamp": 63.733,
+    "caption": "A camera pans over a brightly lit, industrial machine room with vibrant green hues, showcasing intricate gears and machinery surrounded by pipes and wires.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.145,
+          "mechanical industrial environment"
+        ],
+        [
+          0.114,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.134,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.121,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.138,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.129,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.151,
+          "camera panning or zooming"
+        ],
+        [
+          0.125,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.134,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.103,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.153,
+          "live action real footage film"
+        ],
+        [
+          0.153,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.12,
+          "dark night or interior lighting"
+        ],
+        [
+          0.117,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 2086,
+    "timestamp": 69.533,
+    "caption": "A car is visible in a dimly lit, industrial setting with vibrant green accents, surrounded by pipes and wires, as the camera pans across the scene.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.129,
+          "mechanical industrial environment"
+        ],
+        [
+          0.119,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.121,
+          "a car or automobile vehicle"
+        ],
+        [
+          0.118,
+          "mechanical gears and machinery"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.14,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.132,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.141,
+          "camera panning or zooming"
+        ],
+        [
+          0.118,
+          "character climbing or jumping"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.129,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.104,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.151,
+          "live action real footage film"
+        ],
+        [
+          0.149,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.121,
+          "dark night or interior lighting"
+        ],
+        [
+          0.117,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 2260,
+    "timestamp": 75.333,
+    "caption": "A person stands on a coastal area, partially obscured by a tangle of exposed pipes and wires, as the camera pans and captures the scene in a dimly lit, desaturated blue-grey light.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.125,
+          "ocean or coastal area"
+        ],
+        [
+          0.125,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.143,
+          "adult human person"
+        ],
+        [
+          0.142,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.126,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.121,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.151,
+          "camera panning or zooming"
+        ],
+        [
+          0.146,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.121,
+          "dark moody desaturated blue grey"
+        ],
+        [
+          0.115,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.186,
+          "low budget amateur footage"
+        ],
+        [
+          0.172,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.115,
+          "bright daytime sunshine"
+        ],
+        [
+          0.103,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 2434,
+    "timestamp": 81.133,
+    "caption": "A close-up camera shot pans over a cluttered, dimly lit industrial area filled with vibrant green machinery, pipes, and wires, capturing the intricate mechanical gears and machinery in sharp detail.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.143,
+          "mechanical industrial environment"
+        ],
+        [
+          0.124,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.143,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.116,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.154,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.147,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.154,
+          "camera panning or zooming"
+        ],
+        [
+          0.116,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.12,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.111,
+          "black and white monochrome greyscale"
+        ]
+      ],
+      "production_style": [
+        [
+          0.155,
+          "low budget amateur footage"
+        ],
+        [
+          0.146,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.12,
+          "dark night or interior lighting"
+        ],
+        [
+          0.119,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 2608,
+    "timestamp": 86.933,
+    "caption": "A close-up, black and white shot of a complex system of interlocking mechanical gears and machinery is visible, with various pipes and wires visible in the background, as the camera pans and zooms.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.142,
+          "classroom or school setting"
+        ],
+        [
+          0.128,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.13,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.11,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.143,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.126,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.138,
+          "camera panning or zooming"
+        ],
+        [
+          0.122,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.106,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.104,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.166,
+          "low budget amateur footage"
+        ],
+        [
+          0.152,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.108,
+          "bright daytime sunshine"
+        ],
+        [
+          0.089,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 2782,
+    "timestamp": 92.733,
+    "caption": "A close-up, black and white shot of interlocking mechanical gears and machinery is visible, with pipes and wires visible in the background, captured with a slightly shaky, low-budget camera.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.154,
+          "mechanical industrial environment"
+        ],
+        [
+          0.122,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.152,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.124,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.142,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.127,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.145,
+          "camera panning or zooming"
+        ],
+        [
+          0.121,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.107,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.105,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.155,
+          "low budget amateur footage"
+        ],
+        [
+          0.147,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.102,
+          "bright daytime sunshine"
+        ],
+        [
+          0.101,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 2956,
+    "timestamp": 98.533,
+    "caption": "A low-angle camera pans over a dimly lit, industrial space with numerous pipes and wires visible in the background, illuminated by faint, bright sunlight filtering through the scene.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.135,
+          "mechanical industrial environment"
+        ],
+        [
+          0.119,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.125,
+          "no clear foreground subject"
+        ],
+        [
+          0.124,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.131,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.129,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.16,
+          "camera panning or zooming"
+        ],
+        [
+          0.148,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.107,
+          "dark moody desaturated blue grey"
+        ],
+        [
+          0.107,
+          "black and white monochrome greyscale"
+        ]
+      ],
+      "production_style": [
+        [
+          0.184,
+          "low budget amateur footage"
+        ],
+        [
+          0.168,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.115,
+          "bright daytime sunshine"
+        ],
+        [
+          0.096,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 3130,
+    "timestamp": 104.333,
+    "caption": "A dark, desaturated blue-grey cave is illuminated by faint, distant sunlight, with particles suspended in the air and a faintly visible object crashing or falling in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.139,
+          "underground cave or tunnel"
+        ],
+        [
+          0.118,
+          "ocean or coastal area"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.126,
+          "no clear foreground subject"
+        ],
+        [
+          0.123,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.131,
+          "floating particles or dust"
+        ],
+        [
+          0.123,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.164,
+          "object falling or crashing"
+        ],
+        [
+          0.161,
+          "character climbing or jumping"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.115,
+          "dark moody desaturated blue grey"
+        ],
+        [
+          0.114,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.188,
+          "low budget amateur footage"
+        ],
+        [
+          0.18,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.124,
+          "bright daytime sunshine"
+        ],
+        [
+          0.113,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 3304,
+    "timestamp": 110.133,
+    "caption": "A close-up camera shot pans over a cluttered, dimly lit industrial workspace, revealing a complex arrangement of mechanical gears and machinery amidst a tangle of pipes, wires, and other metallic components.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.145,
+          "mechanical industrial environment"
+        ],
+        [
+          0.116,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.136,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.123,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.133,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.125,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.144,
+          "camera panning or zooming"
+        ],
+        [
+          0.117,
+          "vehicle driving moving quickly"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.122,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.098,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.148,
+          "low budget amateur footage"
+        ],
+        [
+          0.145,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.108,
+          "dark night or interior lighting"
+        ],
+        [
+          0.106,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 3478,
+    "timestamp": 115.933,
+    "caption": "A black and white camera pans over a dimly lit industrial scene featuring a complex arrangement of mechanical gears and machinery, with a small animal visible in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.142,
+          "mechanical industrial environment"
+        ],
+        [
+          0.129,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.139,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.127,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.133,
+          "other small animals visible"
+        ],
+        [
+          0.12,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.142,
+          "camera panning or zooming"
+        ],
+        [
+          0.121,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.131,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.099,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.154,
+          "live action real footage film"
+        ],
+        [
+          0.144,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.107,
+          "dark night or interior lighting"
+        ],
+        [
+          0.105,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 3651,
+    "timestamp": 121.7,
+    "caption": "A black and white camera pans across a dark industrial room, revealing a network of pipes and wires surrounding rows of mechanical gears and machinery in the foreground.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.143,
+          "mechanical industrial environment"
+        ],
+        [
+          0.111,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.14,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.116,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.143,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.123,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.148,
+          "camera panning or zooming"
+        ],
+        [
+          0.114,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.108,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.105,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.15,
+          "live action real footage film"
+        ],
+        [
+          0.144,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.113,
+          "dark night or interior lighting"
+        ],
+        [
+          0.102,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 3825,
+    "timestamp": 127.5,
+    "caption": "A camera pans across a vibrant, bright, and saturated green industrial setting, capturing a close-up of intricate mechanical gears and machinery surrounded by pipes, tubes, and wires.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.12,
+          "mechanical industrial environment"
+        ],
+        [
+          0.109,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.113,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.108,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.138,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.127,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.137,
+          "camera panning or zooming"
+        ],
+        [
+          0.105,
+          "character standing still or idle"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.126,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.106,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.136,
+          "live action real footage film"
+        ],
+        [
+          0.134,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.117,
+          "bright daytime sunshine"
+        ],
+        [
+          0.11,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 3999,
+    "timestamp": 133.3,
+    "caption": "A close-up camera shot captures a vibrant, bright, and saturated green-lit industrial machinery setup featuring intricate mechanical gears and pipes, with the lens panning across the complex equipment.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.144,
+          "mechanical industrial environment"
+        ],
+        [
+          0.12,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.14,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.117,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.151,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.139,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.13,
+          "camera panning or zooming"
+        ],
+        [
+          0.115,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.132,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.114,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.143,
+          "live action real footage film"
+        ],
+        [
+          0.141,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.122,
+          "dark night or interior lighting"
+        ],
+        [
+          0.116,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 4173,
+    "timestamp": 139.1,
+    "caption": "A close-up shot in black and white of a mechanical gear system is visible, with a small bird flying into view as the camera pans across the industrial machinery in bright daylight.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.129,
+          "mechanical industrial environment"
+        ],
+        [
+          0.114,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.124,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.124,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.142,
+          "other small animals visible"
+        ],
+        [
+          0.119,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.152,
+          "camera panning or zooming"
+        ],
+        [
+          0.12,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.134,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.104,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.164,
+          "live action real footage film"
+        ],
+        [
+          0.162,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.117,
+          "bright daytime sunshine"
+        ],
+        [
+          0.109,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 4347,
+    "timestamp": 144.9,
+    "caption": "A black and white camera pans over a dimly lit, low-budget industrial scene, showing a close-up of mechanical gears and machinery amidst a faint glimpse of small animals in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.136,
+          "mechanical industrial environment"
+        ],
+        [
+          0.113,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.135,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.116,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.132,
+          "other small animals visible"
+        ],
+        [
+          0.13,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.155,
+          "camera panning or zooming"
+        ],
+        [
+          0.125,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.116,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.095,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.162,
+          "low budget amateur footage"
+        ],
+        [
+          0.159,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.107,
+          "dark night or interior lighting"
+        ],
+        [
+          0.104,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 4521,
+    "timestamp": 150.7,
+    "caption": "A low-budget camera pans over a dimly lit, industrial machinery room illuminated by vibrant green lights, revealing a maze of pipes, wires, and mechanical gears in the foreground.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.133,
+          "mechanical industrial environment"
+        ],
+        [
+          0.131,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.118,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.118,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.148,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.141,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.14,
+          "camera panning or zooming"
+        ],
+        [
+          0.131,
+          "character climbing or jumping"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.141,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.109,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.143,
+          "low budget amateur footage"
+        ],
+        [
+          0.138,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.121,
+          "dark night or interior lighting"
+        ],
+        [
+          0.106,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 4695,
+    "timestamp": 156.5,
+    "caption": "A close-up shot of industrial machinery, including interlocking gears and pipes, is visible in this black and white, low-budget footage captured in bright daylight.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.134,
+          "mechanical industrial environment"
+        ],
+        [
+          0.121,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.121,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.117,
+          "a fierce dragon or reptile"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.129,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.129,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.128,
+          "camera panning or zooming"
+        ],
+        [
+          0.124,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.123,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.109,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.156,
+          "low budget amateur footage"
+        ],
+        [
+          0.155,
+          "old black-and-white vintage footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.103,
+          "bright daytime sunshine"
+        ],
+        [
+          0.099,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 4869,
+    "timestamp": 162.3,
+    "caption": "A low-budget, black and white camera pans over a mechanical industrial environment, capturing a glimpse of small animals amidst the machinery in the bright, sunny daytime.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.122,
+          "mechanical industrial environment"
+        ],
+        [
+          0.117,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.116,
+          "no clear foreground subject"
+        ],
+        [
+          0.114,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.124,
+          "other small animals visible"
+        ],
+        [
+          0.124,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.125,
+          "camera panning or zooming"
+        ],
+        [
+          0.122,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.129,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.102,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.144,
+          "low budget amateur footage"
+        ],
+        [
+          0.144,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.115,
+          "bright daytime sunshine"
+        ],
+        [
+          0.093,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 5043,
+    "timestamp": 168.1,
+    "caption": "A close-up view of interlocking mechanical gears and machinery is visible in a dimly lit, black and white industrial setting, with a small rodent scurrying in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.149,
+          "mechanical industrial environment"
+        ],
+        [
+          0.124,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.143,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.114,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.129,
+          "other small animals visible"
+        ],
+        [
+          0.128,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.128,
+          "camera panning or zooming"
+        ],
+        [
+          0.121,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.12,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.095,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.149,
+          "low budget amateur footage"
+        ],
+        [
+          0.145,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.098,
+          "dark night or interior lighting"
+        ],
+        [
+          0.098,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 5217,
+    "timestamp": 173.9,
+    "caption": "A black and white industrial scene captures a close-up of mechanical gears and machinery as a pipe or wire falls from above, amidst a cluttered and worn mechanical environment.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.127,
+          "mechanical industrial environment"
+        ],
+        [
+          0.117,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.114,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.112,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.127,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.121,
+          "text or signage present"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.12,
+          "object falling or crashing"
+        ],
+        [
+          0.12,
+          "camera panning or zooming"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.133,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.105,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.143,
+          "low budget amateur footage"
+        ],
+        [
+          0.141,
+          "old black-and-white vintage footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.107,
+          "bright daytime sunshine"
+        ],
+        [
+          0.097,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker004",
+    "frame_idx": 5391,
+    "timestamp": 179.7,
+    "caption": "A low-budget, black and white video shows a pan shot of a dimly lit industrial room containing mechanical gears and machinery, with small animals visible in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.141,
+          "mechanical industrial environment"
+        ],
+        [
+          0.134,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.132,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.116,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.132,
+          "other small animals visible"
+        ],
+        [
+          0.125,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.129,
+          "camera panning or zooming"
+        ],
+        [
+          0.12,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.128,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.103,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.141,
+          "low budget amateur footage"
+        ],
+        [
+          0.137,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.106,
+          "dark night or interior lighting"
+        ],
+        [
+          0.105,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  }
+]

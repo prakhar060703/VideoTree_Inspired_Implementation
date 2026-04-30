@@ -1,0 +1,2805 @@
+[
+  {
+    "question_id": 1,
+    "video_id": "video_worker001",
+    "question": "What color are the uniforms worn by the workers in this factory?",
+    "ground_truth": "blue",
+    "gt_aliases": [
+      "C",
+      "blue"
+    ],
+    "predicted": "Blue coveralls with yellow vests",
+    "correct": true,
+    "selected_frames": [],
+    "traversal_stats": {
+      "n_nodes_visited": 1,
+      "n_nodes_pruned": 1,
+      "threshold_used": 0.16,
+      "n_frames_used": 0
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1584,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)"
+      }
+    ]
+  },
+  {
+    "question_id": 2,
+    "video_id": "video_worker001",
+    "question": "What type of surface mat covers the workbenches?",
+    "ground_truth": "green/teal esd anti-static mat",
+    "gt_aliases": [
+      "green/teal",
+      "B",
+      "mat",
+      "esd",
+      "green/teal esd anti-static mat",
+      "anti-static"
+    ],
+    "predicted": "Gray metal workbench surface",
+    "correct": false,
+    "selected_frames": [],
+    "traversal_stats": {
+      "n_nodes_visited": 1,
+      "n_nodes_pruned": 1,
+      "threshold_used": 0.16,
+      "n_frames_used": 0
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1589,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)"
+      }
+    ]
+  },
+  {
+    "question_id": 3,
+    "video_id": "video_worker001",
+    "question": "What type of storage trays are used for parts throughout the factory?",
+    "ground_truth": "black grid/matrix trays",
+    "gt_aliases": [
+      "black",
+      "black grid/matrix trays",
+      "trays",
+      "C",
+      "grid/matrix"
+    ],
+    "predicted": "Standard plastic storage trays",
+    "correct": true,
+    "selected_frames": [
+      {
+        "frame_idx": 1,
+        "depth": 1,
+        "relevance": 0.2074,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 2,
+        "depth": 2,
+        "relevance": 0.19,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 4,
+        "depth": 2,
+        "relevance": 0.1793,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 6,
+        "depth": 2,
+        "relevance": 0.1782,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 18,
+        "depth": 2,
+        "relevance": 0.1583,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 16,
+        "depth": 3,
+        "relevance": 0.2004,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 12,
+        "depth": 3,
+        "relevance": 0.1926,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 10,
+        "depth": 3,
+        "relevance": 0.1882,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 11,
+        "depth": 3,
+        "relevance": 0.1856,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 15,
+        "depth": 3,
+        "relevance": 0.1847,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 13,
+        "depth": 3,
+        "relevance": 0.1845,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 9,
+        "depth": 3,
+        "relevance": 0.1819,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 17,
+        "depth": 3,
+        "relevance": 0.1781,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 31,
+        "depth": 3,
+        "relevance": 0.1767,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 14,
+        "depth": 3,
+        "relevance": 0.1722,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 20,
+        "depth": 3,
+        "relevance": 0.1699,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 25,
+        "depth": 3,
+        "relevance": 0.1683,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 29,
+        "depth": 3,
+        "relevance": 0.1672,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 26,
+        "depth": 3,
+        "relevance": 0.1644,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 28,
+        "depth": 3,
+        "relevance": 0.1635,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 24,
+        "depth": 3,
+        "relevance": 0.1632,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 30,
+        "depth": 3,
+        "relevance": 0.1601,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 21,
+        "depth": 3,
+        "relevance": 0.1576,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 19,
+        "depth": 3,
+        "relevance": 0.1495,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 23,
+        "depth": 3,
+        "relevance": 0.1474,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 10,
+      "n_nodes_pruned": 5,
+      "threshold_used": 0.16,
+      "n_frames_used": 25
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1854,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1854,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 10,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.2074,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 1,
+        "depth": 1,
+        "is_leaf": false,
+        "relevance": 0.183,
+        "n_frames": 28,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 2,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1843,
+        "n_frames": 3,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 4,
+        "depth": 2,
+        "is_leaf": false,
+        "relevance": 0.1797,
+        "n_frames": 21,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 8,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.2004,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 7,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.1819,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 9,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1793,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 5,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.1769,
+        "n_frames": 18,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 4,
+    "video_id": "video_worker001",
+    "question": "What color are the aisle lane markings on the factory floor?",
+    "ground_truth": "blue",
+    "gt_aliases": [
+      "B",
+      "blue"
+    ],
+    "predicted": "Yellow lines on the floor",
+    "correct": false,
+    "selected_frames": [],
+    "traversal_stats": {
+      "n_nodes_visited": 1,
+      "n_nodes_pruned": 1,
+      "threshold_used": 0.16,
+      "n_frames_used": 0
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1432,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)"
+      }
+    ]
+  },
+  {
+    "question_id": 5,
+    "video_id": "video_worker001",
+    "question": "What type of footwear are the workers wearing?",
+    "ground_truth": "open-toe sandals",
+    "gt_aliases": [
+      "C",
+      "open-toe",
+      "open-toe sandals",
+      "sandals"
+    ],
+    "predicted": "Steel-toed work boots",
+    "correct": false,
+    "selected_frames": [],
+    "traversal_stats": {
+      "n_nodes_visited": 1,
+      "n_nodes_pruned": 1,
+      "threshold_used": 0.16,
+      "n_frames_used": 0
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1413,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)"
+      }
+    ]
+  },
+  {
+    "question_id": 6,
+    "video_id": "video_worker001",
+    "question": "What type of floor surface is present in the factory?",
+    "ground_truth": "white ceramic tiles",
+    "gt_aliases": [
+      "white ceramic tiles",
+      "ceramic",
+      "white",
+      "tiles",
+      "C"
+    ],
+    "predicted": "Concrete factory floor",
+    "correct": false,
+    "selected_frames": [
+      {
+        "frame_idx": 1,
+        "depth": 1,
+        "relevance": 0.1754,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 5,
+        "depth": 1,
+        "relevance": 0.1644,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 3,
+        "depth": 1,
+        "relevance": 0.1585,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 4,
+      "n_nodes_pruned": 3,
+      "threshold_used": 0.16,
+      "n_frames_used": 3
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1643,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1643,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 10,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.1754,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 11,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.1667,
+        "n_frames": 2,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 7,
+    "video_id": "video_worker001",
+    "question": "What cooling appliance is present on the factory floor?",
+    "ground_truth": "electric fan",
+    "gt_aliases": [
+      "B",
+      "fan",
+      "electric",
+      "electric fan"
+    ],
+    "predicted": "Industrial air conditioning unit",
+    "correct": false,
+    "selected_frames": [
+      {
+        "frame_idx": 1,
+        "depth": 1,
+        "relevance": 0.1866,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 4,
+        "depth": 2,
+        "relevance": 0.1969,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 2,
+        "depth": 2,
+        "relevance": 0.1939,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 18,
+        "depth": 2,
+        "relevance": 0.182,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 6,
+        "depth": 2,
+        "relevance": 0.1727,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 31,
+        "depth": 3,
+        "relevance": 0.1906,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 9,
+        "depth": 3,
+        "relevance": 0.1905,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 15,
+        "depth": 3,
+        "relevance": 0.1894,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 13,
+        "depth": 3,
+        "relevance": 0.1892,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 11,
+        "depth": 3,
+        "relevance": 0.1868,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 10,
+        "depth": 3,
+        "relevance": 0.1837,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 24,
+        "depth": 3,
+        "relevance": 0.1827,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 12,
+        "depth": 3,
+        "relevance": 0.1823,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 17,
+        "depth": 3,
+        "relevance": 0.1786,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 26,
+        "depth": 3,
+        "relevance": 0.1782,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 28,
+        "depth": 3,
+        "relevance": 0.1769,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 14,
+        "depth": 3,
+        "relevance": 0.1763,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 19,
+        "depth": 3,
+        "relevance": 0.1716,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 20,
+        "depth": 3,
+        "relevance": 0.1713,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 29,
+        "depth": 3,
+        "relevance": 0.1701,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 30,
+        "depth": 3,
+        "relevance": 0.1671,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 21,
+        "depth": 3,
+        "relevance": 0.1669,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 25,
+        "depth": 3,
+        "relevance": 0.1665,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 23,
+        "depth": 3,
+        "relevance": 0.1623,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 9,
+      "n_nodes_pruned": 2,
+      "threshold_used": 0.16,
+      "n_frames_used": 24
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1933,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1933,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 1,
+        "depth": 1,
+        "is_leaf": false,
+        "relevance": 0.1892,
+        "n_frames": 28,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 9,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1969,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 2,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.192,
+        "n_frames": 3,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 10,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.1866,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 4,
+        "depth": 2,
+        "is_leaf": false,
+        "relevance": 0.1853,
+        "n_frames": 21,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 7,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.1905,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 5,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.1836,
+        "n_frames": 18,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 8,
+    "video_id": "video_worker001",
+    "question": "What computer equipment is visible on the shelving unit?",
+    "ground_truth": "a monitor and keyboard",
+    "gt_aliases": [
+      "a",
+      "monitor",
+      "and",
+      "keyboard",
+      "C",
+      "a monitor and keyboard"
+    ],
+    "predicted": "Old desktop computer visible",
+    "correct": false,
+    "selected_frames": [],
+    "traversal_stats": {
+      "n_nodes_visited": 1,
+      "n_nodes_pruned": 1,
+      "threshold_used": 0.16,
+      "n_frames_used": 0
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1527,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)"
+      }
+    ]
+  },
+  {
+    "question_id": 9,
+    "video_id": "video_worker001",
+    "question": "How is the factory workspace organized?",
+    "ground_truth": "individual workstations along benches with shelving units",
+    "gt_aliases": [
+      "workstations",
+      "benches",
+      "individual",
+      "shelving",
+      "along",
+      "individual workstations along benches with shelving units",
+      "with",
+      "units",
+      "B"
+    ],
+    "predicted": "Rows of workstations and machinery",
+    "correct": true,
+    "selected_frames": [
+      {
+        "frame_idx": 4,
+        "depth": 2,
+        "relevance": 0.1731,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 6,
+        "depth": 2,
+        "relevance": 0.1705,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 2,
+        "depth": 2,
+        "relevance": 0.1587,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 18,
+        "depth": 2,
+        "relevance": 0.1562,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 5,
+      "n_nodes_pruned": 6,
+      "threshold_used": 0.16,
+      "n_frames_used": 4
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1652,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1652,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 1,
+        "depth": 1,
+        "is_leaf": false,
+        "relevance": 0.1616,
+        "n_frames": 28,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 9,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1731,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 2,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1699,
+        "n_frames": 3,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 10,
+    "video_id": "video_worker001",
+    "question": "What type of cables are arranged on the multi-slot testing rack?",
+    "ground_truth": "black cables with small connector tips",
+    "gt_aliases": [
+      "black",
+      "small",
+      "black cables with small connector tips",
+      "with",
+      "cables",
+      "connector",
+      "B",
+      "tips"
+    ],
+    "predicted": "Cables are arranged in slots",
+    "correct": true,
+    "selected_frames": [
+      {
+        "frame_idx": 2,
+        "depth": 2,
+        "relevance": 0.1984,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 7,
+        "depth": 2,
+        "relevance": 0.1912,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 8,
+        "depth": 2,
+        "relevance": 0.1664,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 27,
+        "depth": 2,
+        "relevance": 0.1644,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 6,
+        "depth": 2,
+        "relevance": 0.1619,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 18,
+        "depth": 2,
+        "relevance": 0.1419,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 16,
+        "depth": 3,
+        "relevance": 0.1789,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 24,
+        "depth": 3,
+        "relevance": 0.1709,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 10,
+        "depth": 3,
+        "relevance": 0.1704,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 12,
+        "depth": 3,
+        "relevance": 0.1697,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 14,
+        "depth": 3,
+        "relevance": 0.1693,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 15,
+        "depth": 3,
+        "relevance": 0.1657,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 11,
+        "depth": 3,
+        "relevance": 0.1648,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 28,
+        "depth": 3,
+        "relevance": 0.1646,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 23,
+        "depth": 3,
+        "relevance": 0.1644,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 31,
+        "depth": 3,
+        "relevance": 0.1642,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 25,
+        "depth": 3,
+        "relevance": 0.1641,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 21,
+        "depth": 3,
+        "relevance": 0.1629,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 29,
+        "depth": 3,
+        "relevance": 0.1626,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 20,
+        "depth": 3,
+        "relevance": 0.1621,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 13,
+        "depth": 3,
+        "relevance": 0.1598,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 26,
+        "depth": 3,
+        "relevance": 0.1578,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 30,
+        "depth": 3,
+        "relevance": 0.1532,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 17,
+        "depth": 3,
+        "relevance": 0.1513,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 19,
+        "depth": 3,
+        "relevance": 0.1439,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 8,
+      "n_nodes_pruned": 6,
+      "threshold_used": 0.16,
+      "n_frames_used": 25
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1738,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1738,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 1,
+        "depth": 1,
+        "is_leaf": false,
+        "relevance": 0.1751,
+        "n_frames": 28,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 3,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1803,
+        "n_frames": 3,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 2,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1758,
+        "n_frames": 3,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 4,
+        "depth": 2,
+        "is_leaf": false,
+        "relevance": 0.1696,
+        "n_frames": 21,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 8,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.1789,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 5,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.1682,
+        "n_frames": 18,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 11,
+    "video_id": "video_worker001",
+    "question": "What is the primary hand task the worker performs at the workstation?",
+    "ground_truth": "connecting small cable connectors to flat panel devices",
+    "gt_aliases": [
+      "panel",
+      "small",
+      "connecting small cable connectors to flat panel devices",
+      "connectors",
+      "cable",
+      "devices",
+      "B",
+      "to",
+      "connecting",
+      "flat"
+    ],
+    "predicted": "No worker visible in video",
+    "correct": false,
+    "selected_frames": [
+      {
+        "frame_idx": 0,
+        "depth": 1,
+        "relevance": 0.1662,
+        "caption": "A camera pans over a bright and sunny day, capturing a general view of a possibly vibrant green outdoor area, possibly near a school, with small animals visible in the distance.",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 5,
+        "depth": 1,
+        "relevance": 0.1622,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 3,
+        "depth": 1,
+        "relevance": 0.1506,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 4,
+      "n_nodes_pruned": 3,
+      "threshold_used": 0.16,
+      "n_frames_used": 3
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1627,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1627,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 12,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.1662,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 11,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.1615,
+        "n_frames": 2,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 12,
+    "video_id": "video_worker001",
+    "question": "What does the worker do with the flat panel devices?",
+    "ground_truth": "loads them onto a multi-slot rack connected via cables",
+    "gt_aliases": [
+      "them",
+      "a",
+      "loads them onto a multi-slot rack connected via cables",
+      "onto",
+      "rack",
+      "cables",
+      "via",
+      "B",
+      "loads",
+      "multi-slot",
+      "connected"
+    ],
+    "predicted": "Assembles and tests the devices",
+    "correct": true,
+    "selected_frames": [
+      {
+        "frame_idx": 13,
+        "depth": 3,
+        "relevance": 0.1977,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 16,
+        "depth": 3,
+        "relevance": 0.1931,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 14,
+        "depth": 3,
+        "relevance": 0.1853,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 25,
+        "depth": 3,
+        "relevance": 0.184,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 24,
+        "depth": 3,
+        "relevance": 0.1832,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 28,
+        "depth": 3,
+        "relevance": 0.1826,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 15,
+        "depth": 3,
+        "relevance": 0.1822,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 31,
+        "depth": 3,
+        "relevance": 0.1798,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 20,
+        "depth": 3,
+        "relevance": 0.1787,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 11,
+        "depth": 3,
+        "relevance": 0.1784,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 23,
+        "depth": 3,
+        "relevance": 0.1769,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 12,
+        "depth": 3,
+        "relevance": 0.176,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 21,
+        "depth": 3,
+        "relevance": 0.175,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 30,
+        "depth": 3,
+        "relevance": 0.1738,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 26,
+        "depth": 3,
+        "relevance": 0.1737,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 10,
+        "depth": 3,
+        "relevance": 0.1735,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 19,
+        "depth": 3,
+        "relevance": 0.173,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 17,
+        "depth": 3,
+        "relevance": 0.1696,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 29,
+        "depth": 3,
+        "relevance": 0.1691,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 6,
+      "n_nodes_pruned": 4,
+      "threshold_used": 0.16,
+      "n_frames_used": 19
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1896,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1896,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 1,
+        "depth": 1,
+        "is_leaf": false,
+        "relevance": 0.1871,
+        "n_frames": 28,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 4,
+        "depth": 2,
+        "is_leaf": false,
+        "relevance": 0.1862,
+        "n_frames": 21,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 8,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.1931,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 5,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.1849,
+        "n_frames": 18,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 13,
+    "video_id": "video_worker001",
+    "question": "What manufacturing stage does this workstation most likely represent?",
+    "ground_truth": "batch functional testing of electronic panels",
+    "gt_aliases": [
+      "testing",
+      "batch functional testing of electronic panels",
+      "functional",
+      "batch",
+      "B",
+      "of",
+      "electronic",
+      "panels"
+    ],
+    "predicted": "Assembly line production",
+    "correct": false,
+    "selected_frames": [],
+    "traversal_stats": {
+      "n_nodes_visited": 1,
+      "n_nodes_pruned": 1,
+      "threshold_used": 0.16,
+      "n_frames_used": 0
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1576,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)"
+      }
+    ]
+  },
+  {
+    "question_id": 14,
+    "video_id": "video_worker001",
+    "question": "What does the multi-slot rack with cables on each level suggest about the process?",
+    "ground_truth": "multiple units are charged or tested simultaneously",
+    "gt_aliases": [
+      "are",
+      "charged",
+      "units",
+      "multiple",
+      "tested",
+      "A",
+      "simultaneously",
+      "or",
+      "multiple units are charged or tested simultaneously"
+    ],
+    "predicted": "High-performance computing system in use",
+    "correct": true,
+    "selected_frames": [
+      {
+        "frame_idx": 1,
+        "depth": 1,
+        "relevance": 0.167,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 2,
+        "depth": 2,
+        "relevance": 0.1924,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 7,
+        "depth": 2,
+        "relevance": 0.1745,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 6,
+        "depth": 2,
+        "relevance": 0.1605,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 8,
+        "depth": 2,
+        "relevance": 0.1555,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 27,
+        "depth": 2,
+        "relevance": 0.1514,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 18,
+        "depth": 2,
+        "relevance": 0.1281,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 6,
+      "n_nodes_pruned": 5,
+      "threshold_used": 0.16,
+      "n_frames_used": 7
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1616,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1616,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 10,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.167,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 1,
+        "depth": 1,
+        "is_leaf": false,
+        "relevance": 0.1618,
+        "n_frames": 28,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 2,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1684,
+        "n_frames": 3,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 3,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1662,
+        "n_frames": 3,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 15,
+    "video_id": "video_worker001",
+    "question": "How many workers are visible at any point working simultaneously in this video?",
+    "ground_truth": "three or more",
+    "gt_aliases": [
+      "C",
+      "three or more",
+      "more",
+      "three",
+      "or"
+    ],
+    "predicted": "None are visible working",
+    "correct": true,
+    "selected_frames": [
+      {
+        "frame_idx": 0,
+        "depth": 1,
+        "relevance": 0.1962,
+        "caption": "A camera pans over a bright and sunny day, capturing a general view of a possibly vibrant green outdoor area, possibly near a school, with small animals visible in the distance.",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 1,
+        "depth": 1,
+        "relevance": 0.1761,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 5,
+        "depth": 1,
+        "relevance": 0.1738,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 3,
+        "depth": 1,
+        "relevance": 0.1607,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 2,
+        "depth": 2,
+        "relevance": 0.1847,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 4,
+        "depth": 2,
+        "relevance": 0.1811,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 6,
+        "depth": 2,
+        "relevance": 0.174,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 18,
+        "depth": 2,
+        "relevance": 0.1597,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 8,
+      "n_nodes_pruned": 3,
+      "threshold_used": 0.16,
+      "n_frames_used": 8
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1708,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1708,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 12,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.1962,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 10,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.1761,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 11,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.1727,
+        "n_frames": 2,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 1,
+        "depth": 1,
+        "is_leaf": false,
+        "relevance": 0.1631,
+        "n_frames": 28,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 2,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1814,
+        "n_frames": 3,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 9,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1811,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 16,
+    "video_id": "video_worker001",
+    "question": "How does the worker handle the flat panel devices \u2014 with what level of care?",
+    "ground_truth": "carefully with two hands",
+    "gt_aliases": [
+      "carefully",
+      "hands",
+      "with",
+      "B",
+      "carefully with two hands",
+      "two"
+    ],
+    "predicted": "Handles with moderate care",
+    "correct": true,
+    "selected_frames": [
+      {
+        "frame_idx": 1,
+        "depth": 1,
+        "relevance": 0.1827,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 2,
+        "depth": 2,
+        "relevance": 0.1853,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 18,
+        "depth": 2,
+        "relevance": 0.1548,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 6,
+        "depth": 2,
+        "relevance": 0.152,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 13,
+        "depth": 3,
+        "relevance": 0.1841,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 16,
+        "depth": 3,
+        "relevance": 0.182,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 25,
+        "depth": 3,
+        "relevance": 0.1728,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 28,
+        "depth": 3,
+        "relevance": 0.1727,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 31,
+        "depth": 3,
+        "relevance": 0.1712,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 24,
+        "depth": 3,
+        "relevance": 0.1701,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 15,
+        "depth": 3,
+        "relevance": 0.1697,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 14,
+        "depth": 3,
+        "relevance": 0.1684,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 20,
+        "depth": 3,
+        "relevance": 0.1659,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 23,
+        "depth": 3,
+        "relevance": 0.1647,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 21,
+        "depth": 3,
+        "relevance": 0.164,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 11,
+        "depth": 3,
+        "relevance": 0.163,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 19,
+        "depth": 3,
+        "relevance": 0.1623,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 12,
+        "depth": 3,
+        "relevance": 0.1619,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 30,
+        "depth": 3,
+        "relevance": 0.1618,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 29,
+        "depth": 3,
+        "relevance": 0.1598,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 26,
+        "depth": 3,
+        "relevance": 0.1595,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 10,
+        "depth": 3,
+        "relevance": 0.1563,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 17,
+        "depth": 3,
+        "relevance": 0.1554,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 8,
+      "n_nodes_pruned": 5,
+      "threshold_used": 0.16,
+      "n_frames_used": 23
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1792,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1792,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 10,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.1827,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 1,
+        "depth": 1,
+        "is_leaf": false,
+        "relevance": 0.175,
+        "n_frames": 28,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 4,
+        "depth": 2,
+        "is_leaf": false,
+        "relevance": 0.1732,
+        "n_frames": 21,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 8,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.182,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 2,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1722,
+        "n_frames": 3,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 5,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.1717,
+        "n_frames": 18,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 17,
+    "video_id": "video_worker001",
+    "question": "What does the presence of ESD mats at every workstation indicate?",
+    "ground_truth": "products are sensitive to electrostatic discharge",
+    "gt_aliases": [
+      "are",
+      "products are sensitive to electrostatic discharge",
+      "products",
+      "B",
+      "sensitive",
+      "electrostatic",
+      "to",
+      "discharge"
+    ],
+    "predicted": "Precautions against electrical shock",
+    "correct": false,
+    "selected_frames": [
+      {
+        "frame_idx": 15,
+        "depth": 3,
+        "relevance": 0.1764,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 24,
+        "depth": 3,
+        "relevance": 0.175,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 28,
+        "depth": 3,
+        "relevance": 0.1735,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 31,
+        "depth": 3,
+        "relevance": 0.1727,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 29,
+        "depth": 3,
+        "relevance": 0.1709,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 26,
+        "depth": 3,
+        "relevance": 0.1708,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 30,
+        "depth": 3,
+        "relevance": 0.1697,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 25,
+        "depth": 3,
+        "relevance": 0.1696,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 13,
+        "depth": 3,
+        "relevance": 0.1693,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 11,
+        "depth": 3,
+        "relevance": 0.1689,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 17,
+        "depth": 3,
+        "relevance": 0.1661,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 20,
+        "depth": 3,
+        "relevance": 0.1661,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 12,
+        "depth": 3,
+        "relevance": 0.165,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 21,
+        "depth": 3,
+        "relevance": 0.1648,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 19,
+        "depth": 3,
+        "relevance": 0.1627,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 10,
+        "depth": 3,
+        "relevance": 0.1622,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 14,
+        "depth": 3,
+        "relevance": 0.1601,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 23,
+        "depth": 3,
+        "relevance": 0.1596,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 5,
+      "n_nodes_pruned": 4,
+      "threshold_used": 0.16,
+      "n_frames_used": 18
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1795,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1795,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 1,
+        "depth": 1,
+        "is_leaf": false,
+        "relevance": 0.177,
+        "n_frames": 28,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 4,
+        "depth": 2,
+        "is_leaf": false,
+        "relevance": 0.1747,
+        "n_frames": 21,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 5,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.174,
+        "n_frames": 18,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 18,
+    "video_id": "video_worker001",
+    "question": "What is the general workflow sequence observed for the worker?",
+    "ground_truth": "pick up panel \u2192 connect cable \u2192 place on testing rack",
+    "gt_aliases": [
+      "testing",
+      "connect",
+      "panel",
+      "on",
+      "rack",
+      "cable",
+      "B",
+      "up",
+      "\u2192",
+      "place",
+      "pick",
+      "pick up panel \u2192 connect cable \u2192 place on testing rack"
+    ],
+    "predicted": "Prepare, assemble, inspect, package",
+    "correct": false,
+    "selected_frames": [],
+    "traversal_stats": {
+      "n_nodes_visited": 1,
+      "n_nodes_pruned": 1,
+      "threshold_used": 0.16,
+      "n_frames_used": 0
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1352,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)"
+      }
+    ]
+  },
+  {
+    "question_id": 19,
+    "video_id": "video_worker001",
+    "question": "What type of head covering are some workers wearing?",
+    "ground_truth": "blue hair caps/bonnets",
+    "gt_aliases": [
+      "blue hair caps/bonnets",
+      "hair",
+      "B",
+      "caps/bonnets",
+      "blue"
+    ],
+    "predicted": "Hard hats and safety helmets",
+    "correct": false,
+    "selected_frames": [],
+    "traversal_stats": {
+      "n_nodes_visited": 1,
+      "n_nodes_pruned": 1,
+      "threshold_used": 0.16,
+      "n_frames_used": 0
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1413,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)"
+      }
+    ]
+  },
+  {
+    "question_id": 20,
+    "video_id": "video_worker001",
+    "question": "Is the factory aisle between workstations kept clear?",
+    "ground_truth": "yes, the central aisle is open and unobstructed",
+    "gt_aliases": [
+      "the",
+      "and",
+      "central",
+      "is",
+      "open",
+      "aisle",
+      "A",
+      "yes",
+      "yes, the central aisle is open and unobstructed",
+      "unobstructed"
+    ],
+    "predicted": "No visible factory aisle shown",
+    "correct": true,
+    "selected_frames": [
+      {
+        "frame_idx": 0,
+        "depth": 1,
+        "relevance": 0.1749,
+        "caption": "A camera pans over a bright and sunny day, capturing a general view of a possibly vibrant green outdoor area, possibly near a school, with small animals visible in the distance.",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 1,
+        "depth": 1,
+        "relevance": 0.162,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 4,
+      "n_nodes_pruned": 3,
+      "threshold_used": 0.16,
+      "n_frames_used": 2
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1604,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1604,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 12,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.1749,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 10,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.162,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 21,
+    "video_id": "video_worker001",
+    "question": "Workers wear open-toe sandals rather than closed safety footwear. What does this reveal about the factory's safety standard?",
+    "ground_truth": "a gap in ppe compliance \u2014 foot protection is inadequate for an industrial environment",
+    "gt_aliases": [
+      "a",
+      "for",
+      "\u2014",
+      "is",
+      "an",
+      "protection",
+      "in",
+      "gap",
+      "B",
+      "inadequate",
+      "a gap in ppe compliance \u2014 foot protection is inadequate for an industrial environment",
+      "industrial",
+      "environment",
+      "foot",
+      "compliance",
+      "ppe"
+    ],
+    "predicted": "Lax safety standards and poor enforcement",
+    "correct": true,
+    "selected_frames": [],
+    "traversal_stats": {
+      "n_nodes_visited": 1,
+      "n_nodes_pruned": 1,
+      "threshold_used": 0.16,
+      "n_frames_used": 0
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1503,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)"
+      }
+    ]
+  },
+  {
+    "question_id": 22,
+    "video_id": "video_worker001",
+    "question": "What can be inferred about the product type from the combination of ESD mats, black matrix trays, and cable-connected test racks?",
+    "ground_truth": "electrostatic-sensitive electronic devices such as display panels or modules",
+    "gt_aliases": [
+      "modules",
+      "electrostatic-sensitive electronic devices such as display panels or modules",
+      "electrostatic-sensitive",
+      "devices",
+      "B",
+      "as",
+      "display",
+      "or",
+      "such",
+      "electronic",
+      "panels"
+    ],
+    "predicted": "Electronic testing equipment",
+    "correct": true,
+    "selected_frames": [
+      {
+        "frame_idx": 7,
+        "depth": 2,
+        "relevance": 0.1846,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 27,
+        "depth": 2,
+        "relevance": 0.1806,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 8,
+        "depth": 2,
+        "relevance": 0.1587,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 15,
+        "depth": 3,
+        "relevance": 0.1878,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 16,
+        "depth": 3,
+        "relevance": 0.1852,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 12,
+        "depth": 3,
+        "relevance": 0.1833,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 29,
+        "depth": 3,
+        "relevance": 0.1802,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 24,
+        "depth": 3,
+        "relevance": 0.1795,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 20,
+        "depth": 3,
+        "relevance": 0.1792,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 13,
+        "depth": 3,
+        "relevance": 0.1789,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 31,
+        "depth": 3,
+        "relevance": 0.1785,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 14,
+        "depth": 3,
+        "relevance": 0.1783,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 28,
+        "depth": 3,
+        "relevance": 0.177,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 25,
+        "depth": 3,
+        "relevance": 0.1757,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 26,
+        "depth": 3,
+        "relevance": 0.1751,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 10,
+        "depth": 3,
+        "relevance": 0.1747,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 11,
+        "depth": 3,
+        "relevance": 0.1714,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 21,
+        "depth": 3,
+        "relevance": 0.1689,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 17,
+        "depth": 3,
+        "relevance": 0.1663,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 30,
+        "depth": 3,
+        "relevance": 0.165,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 19,
+        "depth": 3,
+        "relevance": 0.1637,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 23,
+        "depth": 3,
+        "relevance": 0.1576,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 7,
+      "n_nodes_pruned": 4,
+      "threshold_used": 0.16,
+      "n_frames_used": 22
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1854,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1854,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 1,
+        "depth": 1,
+        "is_leaf": false,
+        "relevance": 0.1849,
+        "n_frames": 28,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 4,
+        "depth": 2,
+        "is_leaf": false,
+        "relevance": 0.1821,
+        "n_frames": 21,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 8,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.1852,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 3,
+        "depth": 2,
+        "is_leaf": true,
+        "relevance": 0.1809,
+        "n_frames": 3,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 5,
+        "depth": 3,
+        "is_leaf": true,
+        "relevance": 0.1808,
+        "n_frames": 18,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 23,
+    "video_id": "video_worker001",
+    "question": "The video is captured from an egocentric (body-worn) camera. What limitation does this create for activity recognition compared to fixed CCTV?",
+    "ground_truth": "camera motion and tilt make scene context harder to extract consistently",
+    "gt_aliases": [
+      "make",
+      "harder",
+      "and",
+      "context",
+      "camera motion and tilt make scene context harder to extract consistently",
+      "B",
+      "camera",
+      "tilt",
+      "scene",
+      "consistently",
+      "motion",
+      "to",
+      "extract"
+    ],
+    "predicted": "Variable field of view",
+    "correct": false,
+    "selected_frames": [
+      {
+        "frame_idx": 5,
+        "depth": 1,
+        "relevance": 0.214,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 0,
+        "depth": 1,
+        "relevance": 0.2012,
+        "caption": "A camera pans over a bright and sunny day, capturing a general view of a possibly vibrant green outdoor area, possibly near a school, with small animals visible in the distance.",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 3,
+        "depth": 1,
+        "relevance": 0.1985,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      },
+      {
+        "frame_idx": 1,
+        "depth": 1,
+        "relevance": 0.1744,
+        "caption": "[no caption]",
+        "timestamp": 0.0
+      }
+    ],
+    "traversal_stats": {
+      "n_nodes_visited": 5,
+      "n_nodes_pruned": 2,
+      "threshold_used": 0.16,
+      "n_frames_used": 4
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1663,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)\u2192READDED"
+      },
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1663,
+        "n_frames": 32,
+        "action": "EXPANDED"
+      },
+      {
+        "node_id": 11,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.213,
+        "n_frames": 2,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 12,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.2012,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      },
+      {
+        "node_id": 10,
+        "depth": 1,
+        "is_leaf": true,
+        "relevance": 0.1744,
+        "n_frames": 1,
+        "action": "LEAF_SELECTED"
+      }
+    ]
+  },
+  {
+    "question_id": 24,
+    "video_id": "video_worker001",
+    "question": "Based on the layout and activity, which Industry 4.0 monitoring intervention would add most value at this station?",
+    "ground_truth": "computer vision system tracking panel loading rate and cable connection completeness",
+    "gt_aliases": [
+      "computer vision system tracking panel loading rate and cable connection completeness",
+      "panel",
+      "completeness",
+      "and",
+      "vision",
+      "computer",
+      "cable",
+      "B",
+      "loading",
+      "system",
+      "rate",
+      "connection",
+      "tracking"
+    ],
+    "predicted": "Predictive Maintenance Scheduling",
+    "correct": false,
+    "selected_frames": [],
+    "traversal_stats": {
+      "n_nodes_visited": 1,
+      "n_nodes_pruned": 1,
+      "threshold_used": 0.16,
+      "n_frames_used": 0
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1411,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)"
+      }
+    ]
+  },
+  {
+    "question_id": 25,
+    "video_id": "video_worker001",
+    "question": "If a VideoTree pipeline samples only keyframes from this video, which activity would be hardest to detect and why?",
+    "ground_truth": "the precise moment of cable connector insertion \u2014 fine-grained hand action missed between sparse keyframes",
+    "gt_aliases": [
+      "precise",
+      "the",
+      "between",
+      "\u2014",
+      "the precise moment of cable connector insertion \u2014 fine-grained hand action missed between sparse keyframes",
+      "insertion",
+      "action",
+      "cable",
+      "connector",
+      "B",
+      "of",
+      "keyframes",
+      "missed",
+      "moment",
+      "hand",
+      "sparse",
+      "fine-grained"
+    ],
+    "predicted": "Quick hand movements",
+    "correct": true,
+    "selected_frames": [],
+    "traversal_stats": {
+      "n_nodes_visited": 1,
+      "n_nodes_pruned": 1,
+      "threshold_used": 0.16,
+      "n_frames_used": 0
+    },
+    "traversal_log": [
+      {
+        "node_id": 0,
+        "depth": 0,
+        "is_leaf": false,
+        "relevance": 0.1255,
+        "n_frames": 32,
+        "action": "PRUNED(threshold lowered to 0.160)"
+      }
+    ]
+  }
+]

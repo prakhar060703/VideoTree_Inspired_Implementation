@@ -1,0 +1,404 @@
+{
+  "dataset_info": {
+    "total_questions": 25,
+    "videos": {
+      "video_worker001": {
+        "name": "factory051_worker001",
+        "duration_s": null,
+        "type": "Electronics assembly/testing factory - egocentric camera footage"
+      }
+    },
+    "difficulty_distribution": {
+      "easy": 10,
+      "medium": 10,
+      "hard": 5
+    },
+    "question_types": [
+      "object",
+      "scene",
+      "action",
+      "color",
+      "count",
+      "temporal",
+      "causal",
+      "descriptive"
+    ]
+  },
+  "questions": [
+    {
+      "id": 1,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "color",
+      "question": "What color are the uniforms worn by the workers in this factory?",
+      "choices": [
+        "A. White",
+        "B. Orange",
+        "C. Blue",
+        "D. Green"
+      ],
+      "answer": "C",
+      "answer_text": "Blue"
+    },
+    {
+      "id": 2,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What type of surface mat covers the workbenches?",
+      "choices": [
+        "A. Black rubber mat",
+        "B. Green/teal ESD anti-static mat",
+        "C. Bare wooden surface",
+        "D. White foam mat"
+      ],
+      "answer": "B",
+      "answer_text": "Green/teal ESD anti-static mat"
+    },
+    {
+      "id": 3,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What type of storage trays are used for parts throughout the factory?",
+      "choices": [
+        "A. Clear plastic bins",
+        "B. White cardboard trays",
+        "C. Black grid/matrix trays",
+        "D. Metal wire baskets"
+      ],
+      "answer": "C",
+      "answer_text": "Black grid/matrix trays"
+    },
+    {
+      "id": 4,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "color",
+      "question": "What color are the aisle lane markings on the factory floor?",
+      "choices": [
+        "A. Yellow",
+        "B. Blue",
+        "C. Red",
+        "D. White"
+      ],
+      "answer": "B",
+      "answer_text": "Blue"
+    },
+    {
+      "id": 5,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What type of footwear are the workers wearing?",
+      "choices": [
+        "A. Steel-toed boots",
+        "B. Sneakers",
+        "C. Open-toe sandals",
+        "D. No footwear"
+      ],
+      "answer": "C",
+      "answer_text": "Open-toe sandals"
+    },
+    {
+      "id": 6,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "scene",
+      "question": "What type of floor surface is present in the factory?",
+      "choices": [
+        "A. Concrete",
+        "B. Metal grating",
+        "C. White ceramic tiles",
+        "D. Rubber flooring"
+      ],
+      "answer": "C",
+      "answer_text": "White ceramic tiles"
+    },
+    {
+      "id": 7,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What cooling appliance is present on the factory floor?",
+      "choices": [
+        "A. Air conditioner",
+        "B. Electric fan",
+        "C. Evaporative cooler",
+        "D. None visible"
+      ],
+      "answer": "B",
+      "answer_text": "Electric fan"
+    },
+    {
+      "id": 8,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What computer equipment is visible on the shelving unit?",
+      "choices": [
+        "A. Only a monitor",
+        "B. A printer and scanner",
+        "C. A monitor and keyboard",
+        "D. A laptop only"
+      ],
+      "answer": "C",
+      "answer_text": "A monitor and keyboard"
+    },
+    {
+      "id": 9,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "scene",
+      "question": "How is the factory workspace organized?",
+      "choices": [
+        "A. Open floor with no fixed stations",
+        "B. Individual workstations along benches with shelving units",
+        "C. Circular assembly pods",
+        "D. Single long conveyor belt"
+      ],
+      "answer": "B",
+      "answer_text": "Individual workstations along benches with shelving units"
+    },
+    {
+      "id": 10,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What type of cables are arranged on the multi-slot testing rack?",
+      "choices": [
+        "A. Yellow power cables",
+        "B. Black cables with small connector tips",
+        "C. Red coaxial cables",
+        "D. White flat ribbon cables"
+      ],
+      "answer": "B",
+      "answer_text": "Black cables with small connector tips"
+    },
+    {
+      "id": 11,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "What is the primary hand task the worker performs at the workstation?",
+      "choices": [
+        "A. Soldering components onto a PCB",
+        "B. Connecting small cable connectors to flat panel devices",
+        "C. Typing data into a computer",
+        "D. Scanning barcodes on products"
+      ],
+      "answer": "B",
+      "answer_text": "Connecting small cable connectors to flat panel devices"
+    },
+    {
+      "id": 12,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "What does the worker do with the flat panel devices?",
+      "choices": [
+        "A. Wraps them for shipping",
+        "B. Loads them onto a multi-slot rack connected via cables",
+        "C. Stacks them in black trays",
+        "D. Scans them under a camera"
+      ],
+      "answer": "B",
+      "answer_text": "Loads them onto a multi-slot rack connected via cables"
+    },
+    {
+      "id": 13,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "descriptive",
+      "question": "What manufacturing stage does this workstation most likely represent?",
+      "choices": [
+        "A. Raw material preparation",
+        "B. Batch functional testing of electronic panels",
+        "C. Final product packaging",
+        "D. Quality painting and finishing"
+      ],
+      "answer": "B",
+      "answer_text": "Batch functional testing of electronic panels"
+    },
+    {
+      "id": 14,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "scene",
+      "question": "What does the multi-slot rack with cables on each level suggest about the process?",
+      "choices": [
+        "A. Multiple units are charged or tested simultaneously",
+        "B. Cables are stored for later use",
+        "C. Units are dried after washing",
+        "D. Parts await painting"
+      ],
+      "answer": "A",
+      "answer_text": "Multiple units are charged or tested simultaneously"
+    },
+    {
+      "id": 15,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "count",
+      "question": "How many workers are visible at any point working simultaneously in this video?",
+      "choices": [
+        "A. Only one",
+        "B. Two",
+        "C. Three or more",
+        "D. None, area is empty"
+      ],
+      "answer": "C",
+      "answer_text": "Three or more"
+    },
+    {
+      "id": 16,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "How does the worker handle the flat panel devices \u2014 with what level of care?",
+      "choices": [
+        "A. Quickly tossed into bins",
+        "B. Carefully with two hands",
+        "C. Using mechanical grippers",
+        "D. Dragged across the surface"
+      ],
+      "answer": "B",
+      "answer_text": "Carefully with two hands"
+    },
+    {
+      "id": 17,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "descriptive",
+      "question": "What does the presence of ESD mats at every workstation indicate?",
+      "choices": [
+        "A. Workers need cushioned surfaces for comfort",
+        "B. Products are sensitive to electrostatic discharge",
+        "C. Mats are used to absorb chemical spills",
+        "D. Regulatory fire safety requirement"
+      ],
+      "answer": "B",
+      "answer_text": "Products are sensitive to electrostatic discharge"
+    },
+    {
+      "id": 18,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "temporal",
+      "question": "What is the general workflow sequence observed for the worker?",
+      "choices": [
+        "A. Inspect part \u2192 pack \u2192 ship",
+        "B. Pick up panel \u2192 connect cable \u2192 place on testing rack",
+        "C. Load rack \u2192 remove panel \u2192 solder",
+        "D. Scan barcode \u2192 sort \u2192 store in tray"
+      ],
+      "answer": "B",
+      "answer_text": "Pick up panel \u2192 connect cable \u2192 place on testing rack"
+    },
+    {
+      "id": 19,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "object",
+      "question": "What type of head covering are some workers wearing?",
+      "choices": [
+        "A. Hard hats",
+        "B. Blue hair caps/bonnets",
+        "C. Face shields",
+        "D. No head covering"
+      ],
+      "answer": "B",
+      "answer_text": "Blue hair caps/bonnets"
+    },
+    {
+      "id": 20,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "scene",
+      "question": "Is the factory aisle between workstations kept clear?",
+      "choices": [
+        "A. Yes, the central aisle is open and unobstructed",
+        "B. No, boxes block the aisle",
+        "C. Partially, some equipment spills into aisle",
+        "D. There is no visible aisle"
+      ],
+      "answer": "A",
+      "answer_text": "Yes, the central aisle is open and unobstructed"
+    },
+    {
+      "id": 21,
+      "video_id": "video_worker001",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "Workers wear open-toe sandals rather than closed safety footwear. What does this reveal about the factory's safety standard?",
+      "choices": [
+        "A. Full compliance with electronics factory safety norms",
+        "B. A gap in PPE compliance \u2014 foot protection is inadequate for an industrial environment",
+        "C. Sandals are required for ESD grounding",
+        "D. No safety risk exists in this type of factory"
+      ],
+      "answer": "B",
+      "answer_text": "A gap in PPE compliance \u2014 foot protection is inadequate for an industrial environment"
+    },
+    {
+      "id": 22,
+      "video_id": "video_worker001",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "What can be inferred about the product type from the combination of ESD mats, black matrix trays, and cable-connected test racks?",
+      "choices": [
+        "A. Food packaging products",
+        "B. Electrostatic-sensitive electronic devices such as display panels or modules",
+        "C. Hydraulic mechanical parts",
+        "D. Textile or clothing items"
+      ],
+      "answer": "B",
+      "answer_text": "Electrostatic-sensitive electronic devices such as display panels or modules"
+    },
+    {
+      "id": 23,
+      "video_id": "video_worker001",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "The video is captured from an egocentric (body-worn) camera. What limitation does this create for activity recognition compared to fixed CCTV?",
+      "choices": [
+        "A. Lower image resolution",
+        "B. Camera motion and tilt make scene context harder to extract consistently",
+        "C. Cannot capture color information",
+        "D. Only records audio, not video"
+      ],
+      "answer": "B",
+      "answer_text": "Camera motion and tilt make scene context harder to extract consistently"
+    },
+    {
+      "id": 24,
+      "video_id": "video_worker001",
+      "difficulty": "hard",
+      "type": "descriptive",
+      "question": "Based on the layout and activity, which Industry 4.0 monitoring intervention would add most value at this station?",
+      "choices": [
+        "A. Automated cable connection torque sensor",
+        "B. Computer vision system tracking panel loading rate and cable connection completeness",
+        "C. Temperature monitoring of the floor",
+        "D. RFID tagging of worker uniforms"
+      ],
+      "answer": "B",
+      "answer_text": "Computer vision system tracking panel loading rate and cable connection completeness"
+    },
+    {
+      "id": 25,
+      "video_id": "video_worker001",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "If a VideoTree pipeline samples only keyframes from this video, which activity would be hardest to detect and why?",
+      "choices": [
+        "A. Worker walking between stations \u2014 too brief between keyframes",
+        "B. The precise moment of cable connector insertion \u2014 fine-grained hand action missed between sparse keyframes",
+        "C. The color of the worker's uniform \u2014 changes too fast",
+        "D. The number of trays on the shelf \u2014 requires counting across many frames"
+      ],
+      "answer": "B",
+      "answer_text": "The precise moment of cable connector insertion \u2014 fine-grained hand action missed between sparse keyframes"
+    }
+  ]
+}

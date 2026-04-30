@@ -1,0 +1,2498 @@
+[
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 0,
+    "timestamp": 0.0,
+    "caption": "A car is visible in a darkened room, illuminated by colourful, multicoloured lights, as the camera pans or zooms in on the scene.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.15,
+          "classroom or school setting"
+        ],
+        [
+          0.142,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.134,
+          "a car or automobile vehicle"
+        ],
+        [
+          0.128,
+          "mechanical gears and machinery"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.137,
+          "glowing lights or sparks"
+        ],
+        [
+          0.137,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.138,
+          "camera panning or zooming"
+        ],
+        [
+          0.136,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.118,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.112,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.137,
+          "live action real footage film"
+        ],
+        [
+          0.133,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.116,
+          "dark night or interior lighting"
+        ],
+        [
+          0.111,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 174,
+    "timestamp": 5.8,
+    "caption": "A low-budget camera pans across a dimly lit classroom, capturing a brief glimpse of an adult figure amidst a colourful and chaotic atmosphere with faint, glowing sparks visible.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.144,
+          "classroom or school setting"
+        ],
+        [
+          0.14,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.127,
+          "adult human person"
+        ],
+        [
+          0.124,
+          "mechanical gears and machinery"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.148,
+          "glowing lights or sparks"
+        ],
+        [
+          0.137,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.151,
+          "camera panning or zooming"
+        ],
+        [
+          0.135,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.133,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.108,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.143,
+          "low budget amateur footage"
+        ],
+        [
+          0.132,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.126,
+          "dark night or interior lighting"
+        ],
+        [
+          0.118,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 348,
+    "timestamp": 11.6,
+    "caption": "A close-up shot of a complex mechanical system, possibly a clockwork or engine, is visible, with glowing sparks and colorful machinery components in sharp focus as the camera pans across the scene.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.149,
+          "classroom or school setting"
+        ],
+        [
+          0.146,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.13,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.127,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.137,
+          "glowing lights or sparks"
+        ],
+        [
+          0.131,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.155,
+          "camera panning or zooming"
+        ],
+        [
+          0.129,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.127,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.11,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.141,
+          "low budget amateur footage"
+        ],
+        [
+          0.132,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.117,
+          "bright daytime sunshine"
+        ],
+        [
+          0.111,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 522,
+    "timestamp": 17.4,
+    "caption": "A person, likely a teacher, stands in a classroom surrounded by small animals, with a colorful rainbow of hues visible on the walls as the camera pans or zooms in on the scene.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.148,
+          "classroom or school setting"
+        ],
+        [
+          0.136,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.128,
+          "adult human person"
+        ],
+        [
+          0.124,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.135,
+          "other small animals visible"
+        ],
+        [
+          0.134,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.144,
+          "camera panning or zooming"
+        ],
+        [
+          0.138,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.131,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.118,
+          "warm orange red fiery tones"
+        ]
+      ],
+      "production_style": [
+        [
+          0.146,
+          "low budget amateur footage"
+        ],
+        [
+          0.138,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.116,
+          "bright daytime sunshine"
+        ],
+        [
+          0.11,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 696,
+    "timestamp": 23.2,
+    "caption": "A close-up shot of intricate mechanical gears and machinery is visible, illuminated by a vibrant display of colourful sparks and glowing lights, captured with a shaky, low-budget camera.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.147,
+          "classroom or school setting"
+        ],
+        [
+          0.14,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.129,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.127,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.15,
+          "glowing lights or sparks"
+        ],
+        [
+          0.143,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.152,
+          "camera panning or zooming"
+        ],
+        [
+          0.134,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.136,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.108,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.135,
+          "low budget amateur footage"
+        ],
+        [
+          0.128,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.13,
+          "dark night or interior lighting"
+        ],
+        [
+          0.117,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 870,
+    "timestamp": 29.0,
+    "caption": "A camera pans over a bright, sunny day, capturing a kaleidoscope of colourful rainbow hues and possibly some glowing lights amidst a backdrop that resembles a school setting.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.165,
+          "classroom or school setting"
+        ],
+        [
+          0.132,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.124,
+          "no clear foreground subject"
+        ],
+        [
+          0.118,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.136,
+          "glowing lights or sparks"
+        ],
+        [
+          0.132,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.151,
+          "camera panning or zooming"
+        ],
+        [
+          0.135,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.144,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.12,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.144,
+          "low budget amateur footage"
+        ],
+        [
+          0.136,
+          "old black-and-white vintage footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.117,
+          "bright daytime sunshine"
+        ],
+        [
+          0.112,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 1044,
+    "timestamp": 34.8,
+    "caption": "A low-budget camera captures a dimly lit, night-time classroom scene with colourful rainbow hues and faint glowing lights, possibly from a sparkler or fireworks, as it pans or zooms across the room.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.144,
+          "classroom or school setting"
+        ],
+        [
+          0.128,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.127,
+          "no clear foreground subject"
+        ],
+        [
+          0.122,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.148,
+          "glowing lights or sparks"
+        ],
+        [
+          0.14,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.157,
+          "camera panning or zooming"
+        ],
+        [
+          0.139,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.134,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.118,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.145,
+          "low budget amateur footage"
+        ],
+        [
+          0.132,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.126,
+          "dark night or interior lighting"
+        ],
+        [
+          0.119,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 1218,
+    "timestamp": 40.6,
+    "caption": "A close-up camera shot pans over a vibrant, green-lit mechanical assembly, revealing intricate gears and machinery amidst a flurry of sparks.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.159,
+          "classroom or school setting"
+        ],
+        [
+          0.138,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.129,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.125,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.133,
+          "glowing lights or sparks"
+        ],
+        [
+          0.123,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.147,
+          "camera panning or zooming"
+        ],
+        [
+          0.147,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.125,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.12,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.142,
+          "low budget amateur footage"
+        ],
+        [
+          0.139,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.114,
+          "bright daytime sunshine"
+        ],
+        [
+          0.107,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 1392,
+    "timestamp": 46.4,
+    "caption": "A close-up shot of mechanical gears and machinery is visible, illuminated by a burst of colourful sparks as the camera zooms in on the intricate mechanisms.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.149,
+          "classroom or school setting"
+        ],
+        [
+          0.134,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.119,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.114,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.124,
+          "glowing lights or sparks"
+        ],
+        [
+          0.12,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.149,
+          "camera panning or zooming"
+        ],
+        [
+          0.133,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.121,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.108,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.155,
+          "low budget amateur footage"
+        ],
+        [
+          0.15,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.114,
+          "bright daytime sunshine"
+        ],
+        [
+          0.107,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 1566,
+    "timestamp": 52.2,
+    "caption": "A camera is panning over a vibrant, colourful scene, possibly a classroom or school setting, with a mix of rainbow hues and glowing lights visible in the background amidst bright daytime sunshine.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.161,
+          "classroom or school setting"
+        ],
+        [
+          0.12,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.13,
+          "no clear foreground subject"
+        ],
+        [
+          0.119,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.143,
+          "glowing lights or sparks"
+        ],
+        [
+          0.131,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.178,
+          "camera panning or zooming"
+        ],
+        [
+          0.14,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.14,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.131,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.16,
+          "low budget amateur footage"
+        ],
+        [
+          0.149,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.118,
+          "bright daytime sunshine"
+        ],
+        [
+          0.118,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 1740,
+    "timestamp": 58.0,
+    "caption": "A close-up shot of intricately interlocking mechanical gears and machinery is visible, illuminated by a vibrant display of colourful sparks and lights against a dimly lit background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.153,
+          "classroom or school setting"
+        ],
+        [
+          0.133,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.126,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.125,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.147,
+          "glowing lights or sparks"
+        ],
+        [
+          0.145,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.156,
+          "camera panning or zooming"
+        ],
+        [
+          0.139,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.144,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.119,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.135,
+          "low budget amateur footage"
+        ],
+        [
+          0.123,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.118,
+          "dark night or interior lighting"
+        ],
+        [
+          0.116,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 1914,
+    "timestamp": 63.8,
+    "caption": "A low-budget camera pans across a dimly lit, colourful and vibrant interior, capturing a fleeting glimpse of glowing lights or sparks amidst the darkness.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.163,
+          "classroom or school setting"
+        ],
+        [
+          0.136,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.131,
+          "no clear foreground subject"
+        ],
+        [
+          0.125,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.15,
+          "glowing lights or sparks"
+        ],
+        [
+          0.15,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.157,
+          "camera panning or zooming"
+        ],
+        [
+          0.139,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.156,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.132,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.135,
+          "low budget amateur footage"
+        ],
+        [
+          0.128,
+          "documentary style real world"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.127,
+          "dark night or interior lighting"
+        ],
+        [
+          0.125,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 2088,
+    "timestamp": 69.6,
+    "caption": "A close-up view of a whirring mechanical gear system is visible, illuminated by a burst of bright green sparks and surrounded by the faint glow of dimly lit machinery.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.149,
+          "mechanical industrial environment"
+        ],
+        [
+          0.122,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.134,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.114,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.138,
+          "glowing lights or sparks"
+        ],
+        [
+          0.126,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.144,
+          "camera panning or zooming"
+        ],
+        [
+          0.128,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.115,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.112,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.145,
+          "low budget amateur footage"
+        ],
+        [
+          0.145,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.106,
+          "dark night or interior lighting"
+        ],
+        [
+          0.1,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 2262,
+    "timestamp": 75.4,
+    "caption": "A close-up camera shot captures a vibrant, colourful mechanical device with glowing sparks and gears in motion, set against a bright and sunny background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.153,
+          "classroom or school setting"
+        ],
+        [
+          0.136,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.126,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.124,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.142,
+          "glowing lights or sparks"
+        ],
+        [
+          0.132,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.15,
+          "camera panning or zooming"
+        ],
+        [
+          0.135,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.128,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.121,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.149,
+          "live action real footage film"
+        ],
+        [
+          0.148,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.114,
+          "bright daytime sunshine"
+        ],
+        [
+          0.101,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 2436,
+    "timestamp": 81.2,
+    "caption": "A person is wandering through a dimly lit room, surrounded by colourful machinery and small animals, with old mechanical gears and machinery visible in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.154,
+          "classroom or school setting"
+        ],
+        [
+          0.131,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.12,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.115,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.138,
+          "other small animals visible"
+        ],
+        [
+          0.128,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.139,
+          "character exploring or wandering"
+        ],
+        [
+          0.133,
+          "camera panning or zooming"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.136,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.109,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.124,
+          "low budget amateur footage"
+        ],
+        [
+          0.116,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.113,
+          "dark night or interior lighting"
+        ],
+        [
+          0.112,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 2610,
+    "timestamp": 87.0,
+    "caption": "A camera pans across a dimly lit classroom, capturing a brief, colorful flash of sparks or glowing lights amidst a predominantly dark and amateurishly shot scene.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.164,
+          "classroom or school setting"
+        ],
+        [
+          0.134,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.126,
+          "adult human person"
+        ],
+        [
+          0.125,
+          "group of children or students"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.149,
+          "glowing lights or sparks"
+        ],
+        [
+          0.142,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.143,
+          "camera panning or zooming"
+        ],
+        [
+          0.139,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.14,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.108,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.131,
+          "low budget amateur footage"
+        ],
+        [
+          0.125,
+          "documentary style real world"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.122,
+          "dark night or interior lighting"
+        ],
+        [
+          0.115,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 2784,
+    "timestamp": 92.8,
+    "caption": "A hand is holding a sparkler, illuminated by colourful rainbow hues, while the camera pans across the dimly lit classroom, capturing a low-budget, amateur moment.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.154,
+          "classroom or school setting"
+        ],
+        [
+          0.138,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.129,
+          "adult human person"
+        ],
+        [
+          0.123,
+          "mechanical gears and machinery"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.14,
+          "glowing lights or sparks"
+        ],
+        [
+          0.13,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.148,
+          "camera panning or zooming"
+        ],
+        [
+          0.137,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.135,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.116,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.143,
+          "low budget amateur footage"
+        ],
+        [
+          0.14,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.117,
+          "dark night or interior lighting"
+        ],
+        [
+          0.116,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 2958,
+    "timestamp": 98.6,
+    "caption": "A person stands in a brightly lit, amateurly filmed classroom, surrounded by a colorful and lively atmosphere, with small animals visible in the background amidst a subtle camera pan.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.158,
+          "classroom or school setting"
+        ],
+        [
+          0.137,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.128,
+          "adult human person"
+        ],
+        [
+          0.127,
+          "mechanical gears and machinery"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.145,
+          "other small animals visible"
+        ],
+        [
+          0.141,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.143,
+          "camera panning or zooming"
+        ],
+        [
+          0.138,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.137,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.121,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.137,
+          "low budget amateur footage"
+        ],
+        [
+          0.129,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.12,
+          "bright daytime sunshine"
+        ],
+        [
+          0.116,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 3132,
+    "timestamp": 104.4,
+    "caption": "A young adult stands in a colourful, sunlit room, surrounded by small animals, likely in a low-budget school setting, as they wander and explore the space with curiosity.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.162,
+          "classroom or school setting"
+        ],
+        [
+          0.124,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.124,
+          "adult human person"
+        ],
+        [
+          0.123,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.141,
+          "other small animals visible"
+        ],
+        [
+          0.14,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.139,
+          "character exploring or wandering"
+        ],
+        [
+          0.138,
+          "camera panning or zooming"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.151,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.138,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.133,
+          "low budget amateur footage"
+        ],
+        [
+          0.127,
+          "documentary style real world"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.124,
+          "bright daytime sunshine"
+        ],
+        [
+          0.098,
+          "overcast cloudy daylight"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 3306,
+    "timestamp": 110.2,
+    "caption": "A camera pans over a vibrant, bright green-lit industrial scene, showing a complex arrangement of mechanical gears and machinery amidst a haze of glowing sparks and lights.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.137,
+          "mechanical industrial environment"
+        ],
+        [
+          0.136,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.12,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.114,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.144,
+          "glowing lights or sparks"
+        ],
+        [
+          0.118,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.158,
+          "camera panning or zooming"
+        ],
+        [
+          0.123,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.131,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.12,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.16,
+          "live action real footage film"
+        ],
+        [
+          0.158,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.113,
+          "dark night or interior lighting"
+        ],
+        [
+          0.104,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 3480,
+    "timestamp": 116.0,
+    "caption": "A close-up shot of a complex mechanical device with visible gears and machinery is panned and zoomed in on, emitting a vibrant display of colourful sparks and lights in a bright, sunny environment.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.149,
+          "classroom or school setting"
+        ],
+        [
+          0.136,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.124,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.122,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.126,
+          "glowing lights or sparks"
+        ],
+        [
+          0.126,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.149,
+          "camera panning or zooming"
+        ],
+        [
+          0.136,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.123,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.122,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.147,
+          "low budget amateur footage"
+        ],
+        [
+          0.146,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.11,
+          "bright daytime sunshine"
+        ],
+        [
+          0.103,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 3654,
+    "timestamp": 121.8,
+    "caption": "A young student wanders through a vibrant and green classroom, surrounded by the faint glow of possibly makeshift or homemade educational aids, likely on a sunny day.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.162,
+          "classroom or school setting"
+        ],
+        [
+          0.126,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.122,
+          "group of children or students"
+        ],
+        [
+          0.118,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.128,
+          "glowing lights or sparks"
+        ],
+        [
+          0.126,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.139,
+          "character exploring or wandering"
+        ],
+        [
+          0.137,
+          "character climbing or jumping"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.131,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.126,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.143,
+          "low budget amateur footage"
+        ],
+        [
+          0.14,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.107,
+          "bright daytime sunshine"
+        ],
+        [
+          0.089,
+          "overcast cloudy daylight"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 3828,
+    "timestamp": 127.6,
+    "caption": "A young child is wandering through a dimly lit room, surrounded by vibrant green hues, with faint sparks or glowing lights visible in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.165,
+          "classroom or school setting"
+        ],
+        [
+          0.13,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.124,
+          "group of children or students"
+        ],
+        [
+          0.123,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.14,
+          "glowing lights or sparks"
+        ],
+        [
+          0.128,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.142,
+          "character exploring or wandering"
+        ],
+        [
+          0.136,
+          "character climbing or jumping"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.126,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.11,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.136,
+          "low budget amateur footage"
+        ],
+        [
+          0.136,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.109,
+          "dark night or interior lighting"
+        ],
+        [
+          0.103,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 4002,
+    "timestamp": 133.4,
+    "caption": "A camera pans over a dark industrial setting, illuminating a close-up of whirring mechanical gears and machinery as they emit a burst of colourful, rainbow-hued sparks and glowing lights.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.156,
+          "mechanical industrial environment"
+        ],
+        [
+          0.117,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.143,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.125,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.149,
+          "glowing lights or sparks"
+        ],
+        [
+          0.134,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.151,
+          "camera panning or zooming"
+        ],
+        [
+          0.117,
+          "vehicle driving moving quickly"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.118,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.111,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.149,
+          "live action real footage film"
+        ],
+        [
+          0.144,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.139,
+          "dark night or interior lighting"
+        ],
+        [
+          0.096,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 4176,
+    "timestamp": 139.2,
+    "caption": "A group of children wander through a colourful classroom, surrounded by small animals, as they explore the space on a bright, sunny day.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.156,
+          "classroom or school setting"
+        ],
+        [
+          0.137,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.125,
+          "group of children or students"
+        ],
+        [
+          0.118,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.138,
+          "other small animals visible"
+        ],
+        [
+          0.137,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.145,
+          "character exploring or wandering"
+        ],
+        [
+          0.143,
+          "camera panning or zooming"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.135,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.116,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.128,
+          "low budget amateur footage"
+        ],
+        [
+          0.123,
+          "documentary style real world"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.116,
+          "bright daytime sunshine"
+        ],
+        [
+          0.11,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 4350,
+    "timestamp": 145.0,
+    "caption": "A camera pans over a low-lit, amateurly filmed scene of a car in a dark industrial environment, with colourful rainbow hues and glowing sparks visible in the dimly lit surroundings.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.133,
+          "mechanical industrial environment"
+        ],
+        [
+          0.13,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.12,
+          "a car or automobile vehicle"
+        ],
+        [
+          0.12,
+          "mechanical gears and machinery"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.134,
+          "glowing lights or sparks"
+        ],
+        [
+          0.119,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.138,
+          "camera panning or zooming"
+        ],
+        [
+          0.127,
+          "vehicle driving moving quickly"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.132,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.12,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.142,
+          "low budget amateur footage"
+        ],
+        [
+          0.137,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.11,
+          "dark night or interior lighting"
+        ],
+        [
+          0.107,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 4524,
+    "timestamp": 150.8,
+    "caption": "A car is visible in a brightly lit, colourful classroom setting, possibly with a small animal or two in the background, as the camera pans or zooms in.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.138,
+          "classroom or school setting"
+        ],
+        [
+          0.134,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.124,
+          "a car or automobile vehicle"
+        ],
+        [
+          0.122,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.145,
+          "other small animals visible"
+        ],
+        [
+          0.141,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.144,
+          "camera panning or zooming"
+        ],
+        [
+          0.132,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.143,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.116,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.13,
+          "low budget amateur footage"
+        ],
+        [
+          0.128,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.117,
+          "bright daytime sunshine"
+        ],
+        [
+          0.113,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 4698,
+    "timestamp": 156.6,
+    "caption": "A car is visible in a dimly lit setting, possibly a garage or driveway at night, with vibrant green accents and glowing sparks or lights illuminating its exterior.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.156,
+          "classroom or school setting"
+        ],
+        [
+          0.137,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.127,
+          "a car or automobile vehicle"
+        ],
+        [
+          0.125,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.137,
+          "glowing lights or sparks"
+        ],
+        [
+          0.129,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.146,
+          "camera panning or zooming"
+        ],
+        [
+          0.142,
+          "character exploring or wandering"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.121,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.121,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.137,
+          "low budget amateur footage"
+        ],
+        [
+          0.133,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.115,
+          "dark night or interior lighting"
+        ],
+        [
+          0.11,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 4872,
+    "timestamp": 162.4,
+    "caption": "A camera pans across a vibrant, sunlit scene, capturing a kaleidoscope of colourful rainbow hues amidst a backdrop of glowing lights or sparks.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.151,
+          "classroom or school setting"
+        ],
+        [
+          0.132,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.127,
+          "no clear foreground subject"
+        ],
+        [
+          0.125,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.141,
+          "glowing lights or sparks"
+        ],
+        [
+          0.135,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.15,
+          "camera panning or zooming"
+        ],
+        [
+          0.14,
+          "character climbing or jumping"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.141,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.129,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.139,
+          "live action real footage film"
+        ],
+        [
+          0.138,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.119,
+          "bright daytime sunshine"
+        ],
+        [
+          0.106,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 5046,
+    "timestamp": 168.2,
+    "caption": "A close-up shot of an adult human person is visible, illuminated by colourful rainbow hues and possibly glowing lights, amidst a hazy and amateurly filmed daytime classroom scene.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.146,
+          "classroom or school setting"
+        ],
+        [
+          0.132,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.126,
+          "adult human person"
+        ],
+        [
+          0.124,
+          "group of children or students"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.143,
+          "glowing lights or sparks"
+        ],
+        [
+          0.142,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.137,
+          "camera panning or zooming"
+        ],
+        [
+          0.135,
+          "character climbing or jumping"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.14,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.123,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.128,
+          "low budget amateur footage"
+        ],
+        [
+          0.128,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.121,
+          "bright daytime sunshine"
+        ],
+        [
+          0.112,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 5220,
+    "timestamp": 174.0,
+    "caption": "A close-up camera shot pans over a colorful, machinery-filled industrial scene illuminated by glowing sparks and lights, set against a darkened backdrop.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.163,
+          "mechanical industrial environment"
+        ],
+        [
+          0.116,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.152,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.136,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.14,
+          "glowing lights or sparks"
+        ],
+        [
+          0.134,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.166,
+          "camera panning or zooming"
+        ],
+        [
+          0.139,
+          "vehicle driving moving quickly"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.123,
+          "colourful rainbow mixed hues"
+        ],
+        [
+          0.122,
+          "vibrant bright saturated green colors"
+        ]
+      ],
+      "production_style": [
+        [
+          0.152,
+          "live action real footage film"
+        ],
+        [
+          0.146,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.125,
+          "dark night or interior lighting"
+        ],
+        [
+          0.097,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker002",
+    "frame_idx": 5394,
+    "timestamp": 179.8,
+    "caption": "A camera pans over a dimly lit, industrial space filled with rows of mechanical gears, pipes, and wires, the scene illuminated only by faint, desaturated blue-grey lighting.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.169,
+          "mechanical industrial environment"
+        ],
+        [
+          0.128,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.155,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.124,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.145,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.127,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.17,
+          "camera panning or zooming"
+        ],
+        [
+          0.133,
+          "vehicle driving moving quickly"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.104,
+          "dark moody desaturated blue grey"
+        ],
+        [
+          0.101,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.15,
+          "live action real footage film"
+        ],
+        [
+          0.138,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.121,
+          "dark night or interior lighting"
+        ],
+        [
+          0.103,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  }
+]

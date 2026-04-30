@@ -1,0 +1,1166 @@
+{
+  "dataset_info": {
+    "name": "factory051_benchmark",
+    "total_questions": 75,
+    "videos": {
+      "video_worker001": {
+        "name": "factory051_worker001",
+        "duration_s": null,
+        "type": "Electronics assembly/testing factory - egocentric camera footage"
+      },
+      "video_worker002": {
+        "name": "factory051_worker002",
+        "duration_s": null,
+        "type": "Smartwatch QC testing - egocentric camera footage"
+      },
+      "video_worker003": {
+        "name": "factory051_worker003",
+        "duration_s": null,
+        "type": "Factory floor cleaning/sweeping - egocentric camera footage"
+      }
+    },
+    "difficulty_distribution": {
+      "easy": 30,
+      "medium": 30,
+      "hard": 15
+    },
+    "question_types": [
+      "object",
+      "scene",
+      "action",
+      "color",
+      "count",
+      "temporal",
+      "causal",
+      "descriptive"
+    ],
+    "note": "worker004 questions to be added after frames received"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "color",
+      "question": "What color are the uniforms worn by the workers in this factory?",
+      "choices": [
+        "A. White",
+        "B. Orange",
+        "C. Blue",
+        "D. Green"
+      ],
+      "answer": "C",
+      "answer_text": "Blue"
+    },
+    {
+      "id": 2,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What type of surface mat covers the workbenches?",
+      "choices": [
+        "A. Black rubber mat",
+        "B. Green/teal ESD anti-static mat",
+        "C. Bare wooden surface",
+        "D. White foam mat"
+      ],
+      "answer": "B",
+      "answer_text": "Green/teal ESD anti-static mat"
+    },
+    {
+      "id": 3,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What type of storage trays are used for parts throughout the factory?",
+      "choices": [
+        "A. Clear plastic bins",
+        "B. White cardboard trays",
+        "C. Black grid/matrix trays",
+        "D. Metal wire baskets"
+      ],
+      "answer": "C",
+      "answer_text": "Black grid/matrix trays"
+    },
+    {
+      "id": 4,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "color",
+      "question": "What color are the aisle lane markings on the factory floor?",
+      "choices": [
+        "A. Yellow",
+        "B. Blue",
+        "C. Red",
+        "D. White"
+      ],
+      "answer": "B",
+      "answer_text": "Blue"
+    },
+    {
+      "id": 5,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What type of footwear are the workers wearing?",
+      "choices": [
+        "A. Steel-toed boots",
+        "B. Sneakers",
+        "C. Open-toe sandals",
+        "D. No footwear"
+      ],
+      "answer": "C",
+      "answer_text": "Open-toe sandals"
+    },
+    {
+      "id": 6,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "scene",
+      "question": "What type of floor surface is present in the factory?",
+      "choices": [
+        "A. Concrete",
+        "B. Metal grating",
+        "C. White ceramic tiles",
+        "D. Rubber flooring"
+      ],
+      "answer": "C",
+      "answer_text": "White ceramic tiles"
+    },
+    {
+      "id": 7,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What cooling appliance is present on the factory floor?",
+      "choices": [
+        "A. Air conditioner",
+        "B. Electric fan",
+        "C. Evaporative cooler",
+        "D. None visible"
+      ],
+      "answer": "B",
+      "answer_text": "Electric fan"
+    },
+    {
+      "id": 8,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What computer equipment is visible on the shelving unit?",
+      "choices": [
+        "A. Only a monitor",
+        "B. A printer and scanner",
+        "C. A monitor and keyboard",
+        "D. A laptop only"
+      ],
+      "answer": "C",
+      "answer_text": "A monitor and keyboard"
+    },
+    {
+      "id": 9,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "scene",
+      "question": "How is the factory workspace organized?",
+      "choices": [
+        "A. Open floor with no fixed stations",
+        "B. Individual workstations along benches with shelving units",
+        "C. Circular assembly pods",
+        "D. Single long conveyor belt"
+      ],
+      "answer": "B",
+      "answer_text": "Individual workstations along benches with shelving units"
+    },
+    {
+      "id": 10,
+      "video_id": "video_worker001",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What type of cables are arranged on the multi-slot testing rack?",
+      "choices": [
+        "A. Yellow power cables",
+        "B. Black cables with small connector tips",
+        "C. Red coaxial cables",
+        "D. White flat ribbon cables"
+      ],
+      "answer": "B",
+      "answer_text": "Black cables with small connector tips"
+    },
+    {
+      "id": 11,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "What is the primary hand task the worker performs at the workstation?",
+      "choices": [
+        "A. Soldering components onto a PCB",
+        "B. Connecting small cable connectors to flat panel devices",
+        "C. Typing data into a computer",
+        "D. Scanning barcodes on products"
+      ],
+      "answer": "B",
+      "answer_text": "Connecting small cable connectors to flat panel devices"
+    },
+    {
+      "id": 12,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "What does the worker do with the flat panel devices?",
+      "choices": [
+        "A. Wraps them for shipping",
+        "B. Loads them onto a multi-slot rack connected via cables",
+        "C. Stacks them in black trays",
+        "D. Scans them under a camera"
+      ],
+      "answer": "B",
+      "answer_text": "Loads them onto a multi-slot rack connected via cables"
+    },
+    {
+      "id": 13,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "descriptive",
+      "question": "What manufacturing stage does this workstation most likely represent?",
+      "choices": [
+        "A. Raw material preparation",
+        "B. Batch functional testing of electronic panels",
+        "C. Final product packaging",
+        "D. Quality painting and finishing"
+      ],
+      "answer": "B",
+      "answer_text": "Batch functional testing of electronic panels"
+    },
+    {
+      "id": 14,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "scene",
+      "question": "What does the multi-slot rack with cables on each level suggest about the process?",
+      "choices": [
+        "A. Multiple units are charged or tested simultaneously",
+        "B. Cables are stored for later use",
+        "C. Units are dried after washing",
+        "D. Parts await painting"
+      ],
+      "answer": "A",
+      "answer_text": "Multiple units are charged or tested simultaneously"
+    },
+    {
+      "id": 15,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "count",
+      "question": "How many workers are visible at any point working simultaneously in this video?",
+      "choices": [
+        "A. Only one",
+        "B. Two",
+        "C. Three or more",
+        "D. None, area is empty"
+      ],
+      "answer": "C",
+      "answer_text": "Three or more"
+    },
+    {
+      "id": 16,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "How does the worker handle the flat panel devices \u2014 with what level of care?",
+      "choices": [
+        "A. Quickly tossed into bins",
+        "B. Carefully with two hands",
+        "C. Using mechanical grippers",
+        "D. Dragged across the surface"
+      ],
+      "answer": "B",
+      "answer_text": "Carefully with two hands"
+    },
+    {
+      "id": 17,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "descriptive",
+      "question": "What does the presence of ESD mats at every workstation indicate?",
+      "choices": [
+        "A. Workers need cushioned surfaces for comfort",
+        "B. Products are sensitive to electrostatic discharge",
+        "C. Mats are used to absorb chemical spills",
+        "D. Regulatory fire safety requirement"
+      ],
+      "answer": "B",
+      "answer_text": "Products are sensitive to electrostatic discharge"
+    },
+    {
+      "id": 18,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "temporal",
+      "question": "What is the general workflow sequence observed for the worker?",
+      "choices": [
+        "A. Inspect part \u2192 pack \u2192 ship",
+        "B. Pick up panel \u2192 connect cable \u2192 place on testing rack",
+        "C. Load rack \u2192 remove panel \u2192 solder",
+        "D. Scan barcode \u2192 sort \u2192 store in tray"
+      ],
+      "answer": "B",
+      "answer_text": "Pick up panel \u2192 connect cable \u2192 place on testing rack"
+    },
+    {
+      "id": 19,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "object",
+      "question": "What type of head covering are some workers wearing?",
+      "choices": [
+        "A. Hard hats",
+        "B. Blue hair caps/bonnets",
+        "C. Face shields",
+        "D. No head covering"
+      ],
+      "answer": "B",
+      "answer_text": "Blue hair caps/bonnets"
+    },
+    {
+      "id": 20,
+      "video_id": "video_worker001",
+      "difficulty": "medium",
+      "type": "scene",
+      "question": "Is the factory aisle between workstations kept clear?",
+      "choices": [
+        "A. Yes, the central aisle is open and unobstructed",
+        "B. No, boxes block the aisle",
+        "C. Partially, some equipment spills into aisle",
+        "D. There is no visible aisle"
+      ],
+      "answer": "A",
+      "answer_text": "Yes, the central aisle is open and unobstructed"
+    },
+    {
+      "id": 21,
+      "video_id": "video_worker001",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "Workers wear open-toe sandals rather than closed safety footwear. What does this reveal about the factory's safety standard?",
+      "choices": [
+        "A. Full compliance with electronics factory safety norms",
+        "B. A gap in PPE compliance \u2014 foot protection is inadequate for an industrial environment",
+        "C. Sandals are required for ESD grounding",
+        "D. No safety risk exists in this type of factory"
+      ],
+      "answer": "B",
+      "answer_text": "A gap in PPE compliance \u2014 foot protection is inadequate for an industrial environment"
+    },
+    {
+      "id": 22,
+      "video_id": "video_worker001",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "What can be inferred about the product type from the combination of ESD mats, black matrix trays, and cable-connected test racks?",
+      "choices": [
+        "A. Food packaging products",
+        "B. Electrostatic-sensitive electronic devices such as display panels or modules",
+        "C. Hydraulic mechanical parts",
+        "D. Textile or clothing items"
+      ],
+      "answer": "B",
+      "answer_text": "Electrostatic-sensitive electronic devices such as display panels or modules"
+    },
+    {
+      "id": 23,
+      "video_id": "video_worker001",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "The video is captured from an egocentric (body-worn) camera. What limitation does this create for activity recognition compared to fixed CCTV?",
+      "choices": [
+        "A. Lower image resolution",
+        "B. Camera motion and tilt make scene context harder to extract consistently",
+        "C. Cannot capture color information",
+        "D. Only records audio, not video"
+      ],
+      "answer": "B",
+      "answer_text": "Camera motion and tilt make scene context harder to extract consistently"
+    },
+    {
+      "id": 24,
+      "video_id": "video_worker001",
+      "difficulty": "hard",
+      "type": "descriptive",
+      "question": "Based on the layout and activity, which Industry 4.0 monitoring intervention would add most value at this station?",
+      "choices": [
+        "A. Automated cable connection torque sensor",
+        "B. Computer vision system tracking panel loading rate and cable connection completeness",
+        "C. Temperature monitoring of the floor",
+        "D. RFID tagging of worker uniforms"
+      ],
+      "answer": "B",
+      "answer_text": "Computer vision system tracking panel loading rate and cable connection completeness"
+    },
+    {
+      "id": 25,
+      "video_id": "video_worker001",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "If a VideoTree pipeline samples only keyframes from this video, which activity would be hardest to detect and why?",
+      "choices": [
+        "A. Worker walking between stations \u2014 too brief between keyframes",
+        "B. The precise moment of cable connector insertion \u2014 fine-grained hand action missed between sparse keyframes",
+        "C. The color of the worker's uniform \u2014 changes too fast",
+        "D. The number of trays on the shelf \u2014 requires counting across many frames"
+      ],
+      "answer": "B",
+      "answer_text": "The precise moment of cable connector insertion \u2014 fine-grained hand action missed between sparse keyframes"
+    },
+    {
+      "id": 26,
+      "video_id": "video_worker002",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What type of wearable devices are held in the tray throughout the video?",
+      "choices": [
+        "A. Smartphones",
+        "B. Smartwatches",
+        "C. Fitness bands",
+        "D. Earbuds"
+      ],
+      "answer": "B",
+      "answer_text": "Smartwatches"
+    },
+    {
+      "id": 27,
+      "video_id": "video_worker002",
+      "difficulty": "easy",
+      "type": "color",
+      "question": "What colors are displayed on the smartwatch screens in the tray?",
+      "choices": [
+        "A. Only blue",
+        "B. Only red and green",
+        "C. Multiple colors including red, green, blue, and orange",
+        "D. All screens are off/black"
+      ],
+      "answer": "C",
+      "answer_text": "Multiple colors including red, green, blue, and orange"
+    },
+    {
+      "id": 28,
+      "video_id": "video_worker002",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What type of tray holds the smartwatches during inspection?",
+      "choices": [
+        "A. White foam tray",
+        "B. Black grid matrix tray",
+        "C. Metal wire rack",
+        "D. Clear plastic tray"
+      ],
+      "answer": "B",
+      "answer_text": "Black grid matrix tray"
+    },
+    {
+      "id": 29,
+      "video_id": "video_worker002",
+      "difficulty": "easy",
+      "type": "color",
+      "question": "What color uniform is the worker wearing?",
+      "choices": [
+        "A. White",
+        "B. Green",
+        "C. Blue",
+        "D. Orange"
+      ],
+      "answer": "C",
+      "answer_text": "Blue"
+    },
+    {
+      "id": 30,
+      "video_id": "video_worker002",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What footwear is the worker wearing?",
+      "choices": [
+        "A. Safety boots",
+        "B. Blue open-toe sandals",
+        "C. White sneakers",
+        "D. Bare feet"
+      ],
+      "answer": "B",
+      "answer_text": "Blue open-toe sandals"
+    },
+    {
+      "id": 31,
+      "video_id": "video_worker002",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What are the circular/ring-shaped items in the top rows of the tray?",
+      "choices": [
+        "A. Watch straps",
+        "B. Lens caps",
+        "C. Smartwatch cases without screens",
+        "D. O-rings"
+      ],
+      "answer": "C",
+      "answer_text": "Smartwatch cases without screens"
+    },
+    {
+      "id": 32,
+      "video_id": "video_worker002",
+      "difficulty": "easy",
+      "type": "scene",
+      "question": "What type of floor is visible in the workspace?",
+      "choices": [
+        "A. Rubber mat",
+        "B. Concrete",
+        "C. White ceramic tile",
+        "D. Metal grating"
+      ],
+      "answer": "C",
+      "answer_text": "White ceramic tile"
+    },
+    {
+      "id": 33,
+      "video_id": "video_worker002",
+      "difficulty": "easy",
+      "type": "color",
+      "question": "What color are the floor lane markings visible in the workspace?",
+      "choices": [
+        "A. Yellow",
+        "B. Red",
+        "C. Blue",
+        "D. White"
+      ],
+      "answer": "C",
+      "answer_text": "Blue"
+    },
+    {
+      "id": 34,
+      "video_id": "video_worker002",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What does the worker use both hands to do throughout the video?",
+      "choices": [
+        "A. Type on a keyboard",
+        "B. Hold and inspect individual smartwatches",
+        "C. Carry large trays",
+        "D. Attach cables to devices"
+      ],
+      "answer": "B",
+      "answer_text": "Hold and inspect individual smartwatches"
+    },
+    {
+      "id": 35,
+      "video_id": "video_worker002",
+      "difficulty": "easy",
+      "type": "scene",
+      "question": "Are the smartwatch screens in the tray powered on or off?",
+      "choices": [
+        "A. All powered off",
+        "B. Mix \u2014 some on, some off/dark",
+        "C. All powered on showing colors",
+        "D. Cannot determine"
+      ],
+      "answer": "B",
+      "answer_text": "Mix \u2014 some on, some off/dark"
+    },
+    {
+      "id": 36,
+      "video_id": "video_worker002",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "What is the worker's primary task throughout this video?",
+      "choices": [
+        "A. Packaging watches into boxes",
+        "B. Visually inspecting and handling individual smartwatches from a batch tray",
+        "C. Attaching straps to watch bodies",
+        "D. Scanning barcodes on each unit"
+      ],
+      "answer": "B",
+      "answer_text": "Visually inspecting and handling individual smartwatches from a batch tray"
+    },
+    {
+      "id": 37,
+      "video_id": "video_worker002",
+      "difficulty": "medium",
+      "type": "descriptive",
+      "question": "What manufacturing stage does the colored-screen tray most likely represent?",
+      "choices": [
+        "A. Raw material receiving",
+        "B. Display screen color/function testing \u2014 each watch showing a test color",
+        "C. Final packaging before shipment",
+        "D. Battery charging station"
+      ],
+      "answer": "B",
+      "answer_text": "Display screen color/function testing \u2014 each watch showing a test color"
+    },
+    {
+      "id": 38,
+      "video_id": "video_worker002",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "How does the worker handle the smartwatches during inspection?",
+      "choices": [
+        "A. One at a time with one hand",
+        "B. Two watches simultaneously, one in each hand",
+        "C. Using tweezers or tools",
+        "D. Slides them across a surface"
+      ],
+      "answer": "B",
+      "answer_text": "Two watches simultaneously, one in each hand"
+    },
+    {
+      "id": 39,
+      "video_id": "video_worker002",
+      "difficulty": "medium",
+      "type": "causal",
+      "question": "Why do the smartwatches in the tray display different colors (red, green, blue, orange)?",
+      "choices": [
+        "A. Different product variants for different customers",
+        "B. Each color represents a screen test pattern to verify display functionality",
+        "C. Workers painted them different colors",
+        "D. Color indicates battery charge level"
+      ],
+      "answer": "B",
+      "answer_text": "Each color represents a screen test pattern to verify display functionality"
+    },
+    {
+      "id": 40,
+      "video_id": "video_worker002",
+      "difficulty": "medium",
+      "type": "object",
+      "question": "What do the black items with circular connector ports in the tray represent?",
+      "choices": [
+        "A. Defective units set aside",
+        "B. Watch cases without screens \u2014 unassembled units",
+        "C. Spare chargers",
+        "D. Camera modules"
+      ],
+      "answer": "B",
+      "answer_text": "Watch cases without screens \u2014 unassembled units"
+    },
+    {
+      "id": 41,
+      "video_id": "video_worker002",
+      "difficulty": "medium",
+      "type": "temporal",
+      "question": "What is the general workflow sequence observed in this video?",
+      "choices": [
+        "A. Pick watch from tray \u2192 inspect screen on \u2192 place back or sort",
+        "B. Charge watch \u2192 package \u2192 label",
+        "C. Assemble strap \u2192 power on \u2192 ship",
+        "D. Scan barcode \u2192 weigh \u2192 store"
+      ],
+      "answer": "A",
+      "answer_text": "Pick watch from tray \u2192 inspect screen on \u2192 place back or sort"
+    },
+    {
+      "id": 42,
+      "video_id": "video_worker002",
+      "difficulty": "medium",
+      "type": "descriptive",
+      "question": "What does the presence of both assembled watches (with lit screens) and bare cases (no screen) in the same tray suggest?",
+      "choices": [
+        "A. Tray contains mixed production stages \u2014 both finished and unfinished units",
+        "B. All units are the same, screen color is a coincidence",
+        "C. Some watches are broken",
+        "D. Screen units are returns from customers"
+      ],
+      "answer": "A",
+      "answer_text": "Tray contains mixed production stages \u2014 both finished and unfinished units"
+    },
+    {
+      "id": 43,
+      "video_id": "video_worker002",
+      "difficulty": "medium",
+      "type": "count",
+      "question": "Approximately how many smartwatch slots are in the batch tray visible throughout the video?",
+      "choices": [
+        "A. Less than 10",
+        "B. 10\u201320",
+        "C. 30\u201350 or more",
+        "D. Over 100"
+      ],
+      "answer": "C",
+      "answer_text": "30\u201350 or more"
+    },
+    {
+      "id": 44,
+      "video_id": "video_worker002",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "Does the worker move the tray itself or stay stationary while working on it?",
+      "choices": [
+        "A. Carries tray around the factory",
+        "B. Keeps tray in place and reaches across it",
+        "C. Slides tray on a conveyor",
+        "D. Tilts tray to drop items out"
+      ],
+      "answer": "B",
+      "answer_text": "Keeps tray in place and reaches across it"
+    },
+    {
+      "id": 45,
+      "video_id": "video_worker002",
+      "difficulty": "medium",
+      "type": "scene",
+      "question": "Is any support equipment (shelves, racks) visible near the workstation?",
+      "choices": [
+        "A. No, open floor only",
+        "B. Yes, metal shelving racks visible in background",
+        "C. Only a conveyor belt",
+        "D. A large machine press"
+      ],
+      "answer": "B",
+      "answer_text": "Yes, metal shelving racks visible in background"
+    },
+    {
+      "id": 46,
+      "video_id": "video_worker002",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "The worker holds two smartwatches simultaneously during inspection. What quality risk does this create?",
+      "choices": [
+        "A. No risk \u2014 faster is always better",
+        "B. Risk of mixing up pass/fail units or missing defects when attention is split across two devices",
+        "C. Risk of dropping and breaking both",
+        "D. Risk of electrostatic damage from handling two at once"
+      ],
+      "answer": "B",
+      "answer_text": "Risk of mixing up pass/fail units or missing defects when attention is split across two devices"
+    },
+    {
+      "id": 47,
+      "video_id": "video_worker002",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "What does a smartwatch displaying a solid single-color screen (red, green, blue) during factory testing typically indicate?",
+      "choices": [
+        "A. The watch is fully charged",
+        "B. A dead pixel or color uniformity test is running to check display quality",
+        "C. The watch is in shipping mode",
+        "D. The OS is being installed"
+      ],
+      "answer": "B",
+      "answer_text": "A dead pixel or color uniformity test is running to check display quality"
+    },
+    {
+      "id": 48,
+      "video_id": "video_worker002",
+      "difficulty": "hard",
+      "type": "descriptive",
+      "question": "Based on the mixed tray contents (lit screens + bare cases), what production inefficiency is suggested?",
+      "choices": [
+        "A. WIP (Work In Progress) from different assembly stages mixed in one tray, increasing sorting overhead and error risk",
+        "B. The factory is running ahead of schedule",
+        "C. Trays are reused without cleaning",
+        "D. No inefficiency \u2014 this is standard practice"
+      ],
+      "answer": "A",
+      "answer_text": "WIP (Work In Progress) from different assembly stages mixed in one tray, increasing sorting overhead and error risk"
+    },
+    {
+      "id": 49,
+      "video_id": "video_worker002",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "Why is the worker wearing open-toe sandals a concern specific to this task involving small electronic devices?",
+      "choices": [
+        "A. No concern in this environment",
+        "B. Dropped small components like watch cases or screens could cause foot injury and product damage simultaneously",
+        "C. Sandals cause static discharge",
+        "D. Sandals are required PPE for cleanroom environments"
+      ],
+      "answer": "B",
+      "answer_text": "Dropped small components like watch cases or screens could cause foot injury and product damage simultaneously"
+    },
+    {
+      "id": 50,
+      "video_id": "video_worker002",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "If a VideoTree pipeline must identify whether a smartwatch screen test passed or failed, which visual feature is the most reliable signal?",
+      "choices": [
+        "A. The size of the watch",
+        "B. The uniformity and color of the lit screen \u2014 a solid expected color indicates pass, dark or wrong color indicates fail",
+        "C. The worker's hand position",
+        "D. The tray slot number"
+      ],
+      "answer": "B",
+      "answer_text": "The uniformity and color of the lit screen \u2014 a solid expected color indicates pass, dark or wrong color indicates fail"
+    },
+    {
+      "id": 51,
+      "video_id": "video_worker003",
+      "difficulty": "easy",
+      "type": "action",
+      "question": "What is the primary task the worker performs throughout this video?",
+      "choices": [
+        "A. Assembling electronic components",
+        "B. Sweeping the factory floor",
+        "C. Inspecting products in trays",
+        "D. Moving boxes between stations"
+      ],
+      "answer": "B",
+      "answer_text": "Sweeping the factory floor"
+    },
+    {
+      "id": 52,
+      "video_id": "video_worker003",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What cleaning tools does the worker carry throughout the video?",
+      "choices": [
+        "A. Mop and bucket",
+        "B. Broom and dustpan",
+        "C. Vacuum cleaner",
+        "D. Damp cloth and spray bottle"
+      ],
+      "answer": "B",
+      "answer_text": "Broom and dustpan"
+    },
+    {
+      "id": 53,
+      "video_id": "video_worker003",
+      "difficulty": "easy",
+      "type": "color",
+      "question": "What colors are the broom bristles?",
+      "choices": [
+        "A. All black",
+        "B. All white",
+        "C. Red and green",
+        "D. Yellow and blue"
+      ],
+      "answer": "C",
+      "answer_text": "Red and green"
+    },
+    {
+      "id": 54,
+      "video_id": "video_worker003",
+      "difficulty": "easy",
+      "type": "color",
+      "question": "What color is the broom handle?",
+      "choices": [
+        "A. Black",
+        "B. Silver",
+        "C. Red/orange with decorative pattern",
+        "D. Plain wood"
+      ],
+      "answer": "C",
+      "answer_text": "Red/orange with decorative pattern"
+    },
+    {
+      "id": 55,
+      "video_id": "video_worker003",
+      "difficulty": "easy",
+      "type": "color",
+      "question": "What color uniform is the worker wearing?",
+      "choices": [
+        "A. White",
+        "B. Blue",
+        "C. Pink",
+        "D. Green"
+      ],
+      "answer": "B",
+      "answer_text": "Blue"
+    },
+    {
+      "id": 56,
+      "video_id": "video_worker003",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What color is the dustpan?",
+      "choices": [
+        "A. Red",
+        "B. White",
+        "C. Black",
+        "D. Yellow"
+      ],
+      "answer": "C",
+      "answer_text": "Black"
+    },
+    {
+      "id": 57,
+      "video_id": "video_worker003",
+      "difficulty": "easy",
+      "type": "scene",
+      "question": "What type of floor is being swept?",
+      "choices": [
+        "A. Rubber mat",
+        "B. White ceramic tile",
+        "C. Concrete",
+        "D. Metal grating"
+      ],
+      "answer": "B",
+      "answer_text": "White ceramic tile"
+    },
+    {
+      "id": 58,
+      "video_id": "video_worker003",
+      "difficulty": "easy",
+      "type": "color",
+      "question": "What color are the floor lane markings visible in the factory?",
+      "choices": [
+        "A. Yellow",
+        "B. Red",
+        "C. Blue",
+        "D. White"
+      ],
+      "answer": "C",
+      "answer_text": "Blue"
+    },
+    {
+      "id": 59,
+      "video_id": "video_worker003",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What safety equipment is visible on the factory wall during the video?",
+      "choices": [
+        "A. First aid kit",
+        "B. Fire extinguisher (red)",
+        "C. Eye wash station",
+        "D. No safety equipment visible"
+      ],
+      "answer": "B",
+      "answer_text": "Fire extinguisher (red)"
+    },
+    {
+      "id": 60,
+      "video_id": "video_worker003",
+      "difficulty": "easy",
+      "type": "object",
+      "question": "What type of footwear is the worker wearing?",
+      "choices": [
+        "A. Steel-toed boots",
+        "B. Sneakers",
+        "C. Blue open-toe sandals",
+        "D. Rubber boots"
+      ],
+      "answer": "C",
+      "answer_text": "Blue open-toe sandals"
+    },
+    {
+      "id": 61,
+      "video_id": "video_worker003",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "Where does the worker sweep \u2014 only in one spot or across multiple areas?",
+      "choices": [
+        "A. Only at one fixed workstation",
+        "B. Moves through multiple areas of the factory floor",
+        "C. Only in the aisle between lanes",
+        "D. Only near the entrance"
+      ],
+      "answer": "B",
+      "answer_text": "Moves through multiple areas of the factory floor"
+    },
+    {
+      "id": 62,
+      "video_id": "video_worker003",
+      "difficulty": "medium",
+      "type": "scene",
+      "question": "Are other workers visible in the factory while worker003 is cleaning?",
+      "choices": [
+        "A. No, the factory is empty",
+        "B. Yes, other workers in blue uniforms are at their stations",
+        "C. Only supervisors are visible",
+        "D. Only one other worker is visible"
+      ],
+      "answer": "B",
+      "answer_text": "Yes, other workers in blue uniforms are at their stations"
+    },
+    {
+      "id": 63,
+      "video_id": "video_worker003",
+      "difficulty": "medium",
+      "type": "descriptive",
+      "question": "What does the presence of a dedicated cleaning worker during active production suggest about factory management?",
+      "choices": [
+        "A. The factory has poor organization",
+        "B. The factory maintains cleanliness as an ongoing process during production shifts",
+        "C. Cleaning only happens after shifts end",
+        "D. Workers are untrained in 5S"
+      ],
+      "answer": "B",
+      "answer_text": "The factory maintains cleanliness as an ongoing process during production shifts"
+    },
+    {
+      "id": 64,
+      "video_id": "video_worker003",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "Does the worker walk through the marked aisle lanes or across them?",
+      "choices": [
+        "A. Strictly stays within lanes",
+        "B. Crosses and moves between marked zones freely while cleaning",
+        "C. Only sweeps outside the blue lines",
+        "D. Avoids all marked areas"
+      ],
+      "answer": "B",
+      "answer_text": "Crosses and moves between marked zones freely while cleaning"
+    },
+    {
+      "id": 65,
+      "video_id": "video_worker003",
+      "difficulty": "medium",
+      "type": "object",
+      "question": "What type of storage items are visible near the workstations being cleaned?",
+      "choices": [
+        "A. Large metal drums",
+        "B. Black grid trays and shelving units with blue bins",
+        "C. Cardboard boxes only",
+        "D. Glass containers"
+      ],
+      "answer": "B",
+      "answer_text": "Black grid trays and shelving units with blue bins"
+    },
+    {
+      "id": 66,
+      "video_id": "video_worker003",
+      "difficulty": "medium",
+      "type": "scene",
+      "question": "What directional signage is visible on the factory floor?",
+      "choices": [
+        "A. No signage visible",
+        "B. Yellow arrow floor sticker indicating direction",
+        "C. Red stop sign",
+        "D. Green exit signs only"
+      ],
+      "answer": "B",
+      "answer_text": "Yellow arrow floor sticker indicating direction"
+    },
+    {
+      "id": 67,
+      "video_id": "video_worker003",
+      "difficulty": "medium",
+      "type": "descriptive",
+      "question": "How does worker003's task differ fundamentally from worker001 and worker002?",
+      "choices": [
+        "A. Worker003 handles more expensive products",
+        "B. Worker003 performs a support/housekeeping role rather than a production or QC role",
+        "C. Worker003 is a supervisor",
+        "D. Worker003 uses more advanced equipment"
+      ],
+      "answer": "B",
+      "answer_text": "Worker003 performs a support/housekeeping role rather than a production or QC role"
+    },
+    {
+      "id": 68,
+      "video_id": "video_worker003",
+      "difficulty": "medium",
+      "type": "action",
+      "question": "Does the worker appear to collect debris into the dustpan during the video?",
+      "choices": [
+        "A. Yes, broom and dustpan are used together to collect debris",
+        "B. No, only the broom is used",
+        "C. The dustpan is carried but not used",
+        "D. Cannot determine"
+      ],
+      "answer": "A",
+      "answer_text": "Yes, broom and dustpan are used together to collect debris"
+    },
+    {
+      "id": 69,
+      "video_id": "video_worker003",
+      "difficulty": "medium",
+      "type": "scene",
+      "question": "Is the factory floor clean or visibly dirty during the sweeping activity?",
+      "choices": [
+        "A. Heavily soiled with large debris",
+        "B. Mostly clean with minor dust/debris being swept",
+        "C. Wet and slippery",
+        "D. Covered in product packaging"
+      ],
+      "answer": "B",
+      "answer_text": "Mostly clean with minor dust/debris being swept"
+    },
+    {
+      "id": 70,
+      "video_id": "video_worker003",
+      "difficulty": "medium",
+      "type": "temporal",
+      "question": "What is the general movement pattern of the worker throughout the video?",
+      "choices": [
+        "A. Stationary at one point",
+        "B. Continuously walking and sweeping across factory zones",
+        "C. Moving only left and right",
+        "D. Running between stations"
+      ],
+      "answer": "B",
+      "answer_text": "Continuously walking and sweeping across factory zones"
+    },
+    {
+      "id": 71,
+      "video_id": "video_worker003",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "Worker003 is sweeping with open-toe sandals in an active factory with trays of small electronic components nearby. What is the primary risk?",
+      "choices": [
+        "A. No risk \u2014 cleaning staff are exempt from PPE rules",
+        "B. Dropped debris or small components could injure unprotected feet; open sandals also reduce grip on smooth tiles",
+        "C. The broom bristles could damage the floor",
+        "D. Sandals cause static discharge when sweeping"
+      ],
+      "answer": "B",
+      "answer_text": "Dropped debris or small components could injure unprotected feet; open sandals also reduce grip on smooth tiles"
+    },
+    {
+      "id": 72,
+      "video_id": "video_worker003",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "What does the presence of a fire extinguisher visible during the cleaning activity tell us about this area of the factory?",
+      "choices": [
+        "A. Nothing \u2014 fire extinguishers are decorative",
+        "B. The area contains fire hazard sources (electrical equipment, batteries) requiring readily accessible suppression",
+        "C. The area is used for chemical storage",
+        "D. It is required only for inspection purposes"
+      ],
+      "answer": "B",
+      "answer_text": "The area contains fire hazard sources (electrical equipment, batteries) requiring readily accessible suppression"
+    },
+    {
+      "id": 73,
+      "video_id": "video_worker003",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "In a 5S lean manufacturing framework, which 'S' does worker003's activity directly support?",
+      "choices": [
+        "A. Sort (Seiri)",
+        "B. Standardize (Seiketsu)",
+        "C. Shine (Seiso) \u2014 regular cleaning of the workplace",
+        "D. Sustain (Shitsuke)"
+      ],
+      "answer": "C",
+      "answer_text": "Shine (Seiso) \u2014 regular cleaning of the workplace"
+    },
+    {
+      "id": 74,
+      "video_id": "video_worker003",
+      "difficulty": "hard",
+      "type": "descriptive",
+      "question": "What challenge would a VideoTree pipeline face when trying to classify worker003's activity compared to worker001 and worker002?",
+      "choices": [
+        "A. The broom looks identical to assembly tools used in other videos",
+        "B. The egocentric view mostly shows the floor and broom \u2014 limited scene context makes it harder to distinguish factory cleaning from other tasks without the broom visible",
+        "C. Worker003 moves too slowly for keyframe extraction",
+        "D. The blue uniform is identical making worker identity ambiguous"
+      ],
+      "answer": "B",
+      "answer_text": "The egocentric view mostly shows the floor and broom \u2014 limited scene context makes it harder to distinguish factory cleaning from other tasks without the broom visible"
+    },
+    {
+      "id": 75,
+      "video_id": "video_worker003",
+      "difficulty": "hard",
+      "type": "causal",
+      "question": "If debris from cleaning is swept near active electronic component trays, what production quality risk arises?",
+      "choices": [
+        "A. No risk \u2014 dust cannot affect electronics",
+        "B. Dust and debris contamination of open component trays could cause product defects or failures",
+        "C. The floor markings may get damaged",
+        "D. The fire extinguisher may be triggered"
+      ],
+      "answer": "B",
+      "answer_text": "Dust and debris contamination of open component trays could cause product defects or failures"
+    }
+  ]
+}

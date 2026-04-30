@@ -1,0 +1,317 @@
+{
+  "video_id": "video_worker001",
+  "video_path": "/content/factory051_worker001.mp4",
+  "n_frames": 32,
+  "duration_s": 180.03,
+  "fps": 30.0,
+  "branch": 4,
+  "max_depth": 3,
+  "n_nodes": 13,
+  "n_leaves": 10,
+  "frame_timestamps": {
+    "0": 0.0,
+    "174": 5.8,
+    "348": 11.6,
+    "522": 17.4,
+    "696": 23.2,
+    "870": 29.0,
+    "1045": 34.833,
+    "1219": 40.633,
+    "1393": 46.433,
+    "1567": 52.233,
+    "1741": 58.033,
+    "1916": 63.867,
+    "2090": 69.667,
+    "2264": 75.467,
+    "2438": 81.267,
+    "2612": 87.067,
+    "2787": 92.9,
+    "2961": 98.7,
+    "3135": 104.5,
+    "3309": 110.3,
+    "3483": 116.1,
+    "3658": 121.933,
+    "3832": 127.733,
+    "4006": 133.533,
+    "4180": 139.333,
+    "4354": 145.133,
+    "4529": 150.967,
+    "4703": 156.767,
+    "4877": 162.567,
+    "5051": 168.367,
+    "5225": 174.167,
+    "5400": 180.0
+  },
+  "tree": {
+    "node_id": 0,
+    "depth": 0,
+    "is_leaf": false,
+    "frame_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "centroid_norm": 0.9999999403953552,
+    "relevance_score": 0.0,
+    "selected_for_query": false,
+    "n_frames": 32,
+    "children": [
+      {
+        "node_id": 1,
+        "depth": 1,
+        "is_leaf": false,
+        "frame_indices": [
+          2,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "centroid_norm": 1.0,
+        "relevance_score": 0.0,
+        "selected_for_query": false,
+        "n_frames": 28,
+        "children": [
+          {
+            "node_id": 2,
+            "depth": 2,
+            "is_leaf": true,
+            "frame_indices": [
+              2,
+              6,
+              18
+            ],
+            "centroid_norm": 1.0,
+            "relevance_score": 0.0,
+            "selected_for_query": false,
+            "n_frames": 3,
+            "children": []
+          },
+          {
+            "node_id": 3,
+            "depth": 2,
+            "is_leaf": true,
+            "frame_indices": [
+              7,
+              8,
+              27
+            ],
+            "centroid_norm": 0.9999999403953552,
+            "relevance_score": 0.0,
+            "selected_for_query": false,
+            "n_frames": 3,
+            "children": []
+          },
+          {
+            "node_id": 4,
+            "depth": 2,
+            "is_leaf": false,
+            "frame_indices": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              28,
+              29,
+              30,
+              31
+            ],
+            "centroid_norm": 0.9999999403953552,
+            "relevance_score": 0.0,
+            "selected_for_query": false,
+            "n_frames": 21,
+            "children": [
+              {
+                "node_id": 5,
+                "depth": 3,
+                "is_leaf": true,
+                "frame_indices": [
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  17,
+                  19,
+                  20,
+                  21,
+                  23,
+                  24,
+                  25,
+                  26,
+                  28,
+                  29,
+                  30,
+                  31
+                ],
+                "centroid_norm": 1.0,
+                "relevance_score": 0.0,
+                "selected_for_query": false,
+                "n_frames": 18,
+                "children": []
+              },
+              {
+                "node_id": 6,
+                "depth": 3,
+                "is_leaf": true,
+                "frame_indices": [
+                  22
+                ],
+                "centroid_norm": 1.0,
+                "relevance_score": 0.0,
+                "selected_for_query": false,
+                "n_frames": 1,
+                "children": []
+              },
+              {
+                "node_id": 7,
+                "depth": 3,
+                "is_leaf": true,
+                "frame_indices": [
+                  9
+                ],
+                "centroid_norm": 1.0,
+                "relevance_score": 0.0,
+                "selected_for_query": false,
+                "n_frames": 1,
+                "children": []
+              },
+              {
+                "node_id": 8,
+                "depth": 3,
+                "is_leaf": true,
+                "frame_indices": [
+                  16
+                ],
+                "centroid_norm": 1.0,
+                "relevance_score": 0.0,
+                "selected_for_query": false,
+                "n_frames": 1,
+                "children": []
+              }
+            ]
+          },
+          {
+            "node_id": 9,
+            "depth": 2,
+            "is_leaf": true,
+            "frame_indices": [
+              4
+            ],
+            "centroid_norm": 1.0,
+            "relevance_score": 0.0,
+            "selected_for_query": false,
+            "n_frames": 1,
+            "children": []
+          }
+        ]
+      },
+      {
+        "node_id": 10,
+        "depth": 1,
+        "is_leaf": true,
+        "frame_indices": [
+          1
+        ],
+        "centroid_norm": 1.0,
+        "relevance_score": 0.0,
+        "selected_for_query": false,
+        "n_frames": 1,
+        "children": []
+      },
+      {
+        "node_id": 11,
+        "depth": 1,
+        "is_leaf": true,
+        "frame_indices": [
+          3,
+          5
+        ],
+        "centroid_norm": 1.0,
+        "relevance_score": 0.0,
+        "selected_for_query": false,
+        "n_frames": 2,
+        "children": []
+      },
+      {
+        "node_id": 12,
+        "depth": 1,
+        "is_leaf": true,
+        "frame_indices": [
+          0
+        ],
+        "centroid_norm": 1.0,
+        "relevance_score": 0.0,
+        "selected_for_query": false,
+        "n_frames": 1,
+        "children": []
+      }
+    ]
+  }
+}

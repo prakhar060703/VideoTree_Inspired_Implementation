@@ -1,0 +1,2498 @@
+[
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 0,
+    "timestamp": 0.0,
+    "caption": "A camera pans over a bright and sunny day, capturing a general view of a possibly vibrant green outdoor area, possibly near a school, with small animals visible in the distance.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.157,
+          "classroom or school setting"
+        ],
+        [
+          0.146,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.14,
+          "no clear foreground subject"
+        ],
+        [
+          0.128,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.143,
+          "other small animals visible"
+        ],
+        [
+          0.118,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.174,
+          "camera panning or zooming"
+        ],
+        [
+          0.134,
+          "character running or sprinting fast"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.103,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.092,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.167,
+          "live action real footage film"
+        ],
+        [
+          0.151,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.111,
+          "bright daytime sunshine"
+        ],
+        [
+          0.104,
+          "overcast cloudy daylight"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 174,
+    "timestamp": 5.8,
+    "caption": "A close-up shot of a complex system of interlocking mechanical gears and machinery is visible, with vibrant green hues and a multitude of pipes and wires surrounding it.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.14,
+          "mechanical industrial environment"
+        ],
+        [
+          0.107,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.117,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.111,
+          "a fierce dragon or reptile"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.113,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.104,
+          "floating particles or dust"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.151,
+          "camera panning or zooming"
+        ],
+        [
+          0.14,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.096,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.086,
+          "black and white monochrome greyscale"
+        ]
+      ],
+      "production_style": [
+        [
+          0.154,
+          "live action real footage film"
+        ],
+        [
+          0.147,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.095,
+          "dark night or interior lighting"
+        ],
+        [
+          0.084,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 348,
+    "timestamp": 11.6,
+    "caption": "A camera pans across a vibrant, industrial scene, capturing a close-up view of a complex system of interlocking mechanical gears and machinery surrounded by a tangle of pipes and wires.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.154,
+          "mechanical industrial environment"
+        ],
+        [
+          0.129,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.145,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.134,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.154,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.129,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.161,
+          "camera panning or zooming"
+        ],
+        [
+          0.146,
+          "character climbing or jumping"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.131,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.11,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.169,
+          "live action real footage film"
+        ],
+        [
+          0.153,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.111,
+          "bright daytime sunshine"
+        ],
+        [
+          0.11,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 522,
+    "timestamp": 17.4,
+    "caption": "A person stands in a dimly lit, earth-toned indoor room as the camera pans or zooms, with faint particles suspended in the air.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.136,
+          "indoor room interior"
+        ],
+        [
+          0.124,
+          "mechanical industrial environment"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.136,
+          "adult human person"
+        ],
+        [
+          0.129,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.132,
+          "floating particles or dust"
+        ],
+        [
+          0.129,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.16,
+          "camera panning or zooming"
+        ],
+        [
+          0.15,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.137,
+          "earthy brown tan natural tones"
+        ],
+        [
+          0.119,
+          "warm orange red fiery tones"
+        ]
+      ],
+      "production_style": [
+        [
+          0.181,
+          "live action real footage film"
+        ],
+        [
+          0.177,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.129,
+          "bright daytime sunshine"
+        ],
+        [
+          0.104,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 696,
+    "timestamp": 23.2,
+    "caption": "A close-up shot of a complex mechanical system, likely a factory machine, is visible in the frame, with vibrant green hues and a haze of floating particles suspended in the air.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.15,
+          "mechanical industrial environment"
+        ],
+        [
+          0.108,
+          "indoor room interior"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.154,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.124,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.131,
+          "floating particles or dust"
+        ],
+        [
+          0.127,
+          "pipes or tubes or wires"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.141,
+          "camera panning or zooming"
+        ],
+        [
+          0.125,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.122,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.111,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.168,
+          "live action real footage film"
+        ],
+        [
+          0.143,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.103,
+          "bright daytime sunshine"
+        ],
+        [
+          0.096,
+          "overcast cloudy daylight"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 870,
+    "timestamp": 29.0,
+    "caption": "A camera pans over a dimly lit, industrial area with a haze of floating particles in the air, capturing a desaturated blue-grey scene with faint hints of bright daylight.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.151,
+          "mechanical industrial environment"
+        ],
+        [
+          0.143,
+          "indoor room interior"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.139,
+          "no clear foreground subject"
+        ],
+        [
+          0.137,
+          "animated humanoid character"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.14,
+          "floating particles or dust"
+        ],
+        [
+          0.138,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.168,
+          "camera panning or zooming"
+        ],
+        [
+          0.161,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.125,
+          "dark moody desaturated blue grey"
+        ],
+        [
+          0.121,
+          "cold icy blue white snowy palette"
+        ]
+      ],
+      "production_style": [
+        [
+          0.188,
+          "live action real footage film"
+        ],
+        [
+          0.18,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.128,
+          "bright daytime sunshine"
+        ],
+        [
+          0.124,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 1045,
+    "timestamp": 34.833,
+    "caption": "A close-up shot of a rotating mechanical gear system is captured in a bright, sunny industrial environment, surrounded by vibrant green pipes and machinery.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.15,
+          "mechanical industrial environment"
+        ],
+        [
+          0.119,
+          "classroom or school setting"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.144,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.118,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.144,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.119,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.15,
+          "camera panning or zooming"
+        ],
+        [
+          0.131,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.128,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.107,
+          "black and white monochrome greyscale"
+        ]
+      ],
+      "production_style": [
+        [
+          0.158,
+          "live action real footage film"
+        ],
+        [
+          0.151,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.12,
+          "bright daytime sunshine"
+        ],
+        [
+          0.115,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 1219,
+    "timestamp": 40.633,
+    "caption": "In a brightly lit, industrial setting, a close-up shot of intricately interlocking gears and machinery is captured, with vibrant green hues dominating the scene amidst a network of pipes and wires.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.143,
+          "mechanical industrial environment"
+        ],
+        [
+          0.129,
+          "urban city street"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.136,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.129,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.169,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.154,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.129,
+          "camera panning or zooming"
+        ],
+        [
+          0.122,
+          "character climbing or jumping"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.145,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.13,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.121,
+          "high quality 3D CGI animation"
+        ],
+        [
+          0.12,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.142,
+          "dark night or interior lighting"
+        ],
+        [
+          0.138,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 1393,
+    "timestamp": 46.433,
+    "caption": "A close-up camera shot captures a complex arrangement of mechanical gears and machinery illuminated by vibrant, bright, and saturated green lights, with pipes and wires visible in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.14,
+          "mechanical industrial environment"
+        ],
+        [
+          0.122,
+          "open field or meadow"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.135,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.119,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.165,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.148,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.14,
+          "camera panning or zooming"
+        ],
+        [
+          0.123,
+          "character standing still or idle"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.147,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.115,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.131,
+          "low budget amateur footage"
+        ],
+        [
+          0.117,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.133,
+          "dark night or interior lighting"
+        ],
+        [
+          0.126,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 1567,
+    "timestamp": 52.233,
+    "caption": "A close-up shot of a complex mechanical system with vibrant green machinery is visible, partially obscured by a tangled network of pipes, wires, and tubes, as the camera pans across the scene.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.146,
+          "mechanical industrial environment"
+        ],
+        [
+          0.13,
+          "ocean or coastal area"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.131,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.126,
+          "water river lake or sea"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.154,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.14,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.141,
+          "camera panning or zooming"
+        ],
+        [
+          0.128,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.115,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.112,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.156,
+          "live action real footage film"
+        ],
+        [
+          0.143,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.121,
+          "bright daytime sunshine"
+        ],
+        [
+          0.12,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 1741,
+    "timestamp": 58.033,
+    "caption": "A black and white camera pans over a mechanical industrial landscape featuring intricate gears and machinery surrounded by a web of pipes, tubes, and wires in the bright light of a sunny day.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.152,
+          "mechanical industrial environment"
+        ],
+        [
+          0.12,
+          "animated cartoon background"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.146,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.12,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.151,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.124,
+          "text or signage present"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.135,
+          "camera panning or zooming"
+        ],
+        [
+          0.12,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.11,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.108,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.148,
+          "live action real footage film"
+        ],
+        [
+          0.136,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.116,
+          "bright daytime sunshine"
+        ],
+        [
+          0.108,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 1916,
+    "timestamp": 63.867,
+    "caption": "A black and white camera pans over a complex arrangement of mechanical gears, machinery, and pipes in a bright, sunny industrial environment.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.149,
+          "mechanical industrial environment"
+        ],
+        [
+          0.125,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.14,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.123,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.142,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.125,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.14,
+          "camera panning or zooming"
+        ],
+        [
+          0.126,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.108,
+          "black and white monochrome greyscale"
+        ],
+        [
+          0.1,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.157,
+          "live action real footage film"
+        ],
+        [
+          0.138,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.115,
+          "bright daytime sunshine"
+        ],
+        [
+          0.108,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 2090,
+    "timestamp": 69.667,
+    "caption": "A camera pans over a vibrant, industrial scene of mechanical gears and machinery surrounded by pipes and wires, bathed in bright, saturated green colors under the warm glow of a sunny daytime sky.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.147,
+          "mechanical industrial environment"
+        ],
+        [
+          0.123,
+          "ocean or coastal area"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.131,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.119,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.153,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.131,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.13,
+          "camera panning or zooming"
+        ],
+        [
+          0.114,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.105,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.104,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.149,
+          "live action real footage film"
+        ],
+        [
+          0.136,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.116,
+          "bright daytime sunshine"
+        ],
+        [
+          0.106,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 2264,
+    "timestamp": 75.467,
+    "caption": "A camera pans over a brightly lit, industrial machine room with vibrant green hues, revealing a complex system of interlocking gears and machinery surrounded by pipes and wires.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.145,
+          "mechanical industrial environment"
+        ],
+        [
+          0.118,
+          "indoor room interior"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.115,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.113,
+          "animated humanoid character"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.137,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.12,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.134,
+          "camera panning or zooming"
+        ],
+        [
+          0.121,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.103,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.098,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.153,
+          "live action real footage film"
+        ],
+        [
+          0.143,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.115,
+          "dark night or interior lighting"
+        ],
+        [
+          0.111,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 2438,
+    "timestamp": 81.267,
+    "caption": "A close-up shot of a complex gear system is visible, with vibrant green machinery and pipes or wires visible in the background, bathed in bright daylight.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.139,
+          "mechanical industrial environment"
+        ],
+        [
+          0.123,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.123,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.113,
+          "animated humanoid character"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.145,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.128,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.136,
+          "camera panning or zooming"
+        ],
+        [
+          0.122,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.098,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.097,
+          "black and white monochrome greyscale"
+        ]
+      ],
+      "production_style": [
+        [
+          0.155,
+          "live action real footage film"
+        ],
+        [
+          0.139,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.115,
+          "bright daytime sunshine"
+        ],
+        [
+          0.11,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 2612,
+    "timestamp": 87.067,
+    "caption": "A close-up camera shot pans over a vibrant, green-lit industrial scene, revealing a complex arrangement of interlocking gears and machinery surrounded by a network of pipes and wires.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.15,
+          "mechanical industrial environment"
+        ],
+        [
+          0.132,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.131,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.126,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.143,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.132,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.146,
+          "camera panning or zooming"
+        ],
+        [
+          0.127,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.113,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.106,
+          "black and white monochrome greyscale"
+        ]
+      ],
+      "production_style": [
+        [
+          0.159,
+          "live action real footage film"
+        ],
+        [
+          0.143,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.118,
+          "bright daytime sunshine"
+        ],
+        [
+          0.113,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 2787,
+    "timestamp": 92.9,
+    "caption": "A close-up shot of a complex system of interlocking mechanical gears and machinery is visible, surrounded by a tangle of pipes and wires, under the bright glow of vibrant green lighting.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.151,
+          "mechanical industrial environment"
+        ],
+        [
+          0.124,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.123,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.122,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.141,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.132,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.15,
+          "camera panning or zooming"
+        ],
+        [
+          0.13,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.122,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.095,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.158,
+          "live action real footage film"
+        ],
+        [
+          0.155,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.12,
+          "dark night or interior lighting"
+        ],
+        [
+          0.11,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 2961,
+    "timestamp": 98.7,
+    "caption": "A camera pans over a vibrant, green-lit industrial machinery room, capturing a close-up of interlocking gears and pipes amidst a flurry of motion.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.138,
+          "mechanical industrial environment"
+        ],
+        [
+          0.107,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.122,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.116,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.146,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.119,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.12,
+          "camera panning or zooming"
+        ],
+        [
+          0.099,
+          "character standing still or idle"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.102,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.086,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.119,
+          "live action real footage film"
+        ],
+        [
+          0.115,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.101,
+          "bright daytime sunshine"
+        ],
+        [
+          0.099,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 3135,
+    "timestamp": 104.5,
+    "caption": "A close-up camera shot pans over a vibrant, bright green industrial scene, revealing intricate mechanical gears, machinery, and pipes amidst the bustling machinery.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.144,
+          "mechanical industrial environment"
+        ],
+        [
+          0.129,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.14,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.133,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.146,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.118,
+          "text or signage present"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.126,
+          "camera panning or zooming"
+        ],
+        [
+          0.118,
+          "character running or sprinting fast"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.134,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.095,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.151,
+          "live action real footage film"
+        ],
+        [
+          0.135,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.105,
+          "bright daytime sunshine"
+        ],
+        [
+          0.103,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 3309,
+    "timestamp": 110.3,
+    "caption": "A camera pans over a dark industrial scene with vibrant green hues, showing flames and smoke emanating from pipes and tubes amidst a chaotic, live-action environment.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.125,
+          "mechanical industrial environment"
+        ],
+        [
+          0.108,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.103,
+          "fire flames and smoke"
+        ],
+        [
+          0.1,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.136,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.124,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.126,
+          "camera panning or zooming"
+        ],
+        [
+          0.101,
+          "character standing still or idle"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.099,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.091,
+          "dark moody desaturated blue grey"
+        ]
+      ],
+      "production_style": [
+        [
+          0.127,
+          "live action real footage film"
+        ],
+        [
+          0.118,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.114,
+          "dark night or interior lighting"
+        ],
+        [
+          0.1,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 3483,
+    "timestamp": 116.1,
+    "caption": "A camera pans over a dimly lit industrial machinery room, capturing a close-up view of a complex system of interlocking mechanical gears and pipes set against a backdrop of vibrant, bright green hues.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.13,
+          "mechanical industrial environment"
+        ],
+        [
+          0.117,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.107,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.105,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.141,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.128,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.13,
+          "camera panning or zooming"
+        ],
+        [
+          0.102,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.101,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.089,
+          "black and white monochrome greyscale"
+        ]
+      ],
+      "production_style": [
+        [
+          0.13,
+          "live action real footage film"
+        ],
+        [
+          0.117,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.125,
+          "dark night or interior lighting"
+        ],
+        [
+          0.106,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 3658,
+    "timestamp": 121.933,
+    "caption": "A camera pans over a brightly lit industrial machinery room, its vibrant green machinery and pipes illuminated by interior lighting, with mechanical gears and machinery in motion.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.124,
+          "mechanical industrial environment"
+        ],
+        [
+          0.105,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.11,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.106,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.143,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.125,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.132,
+          "camera panning or zooming"
+        ],
+        [
+          0.106,
+          "character standing still or idle"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.101,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.087,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.122,
+          "live action real footage film"
+        ],
+        [
+          0.109,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.114,
+          "dark night or interior lighting"
+        ],
+        [
+          0.1,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 3832,
+    "timestamp": 127.733,
+    "caption": "A car is visible in a dimly lit, industrial setting, with vibrant green hues and pipes or wires in the background, as the camera pans or zooms in.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.129,
+          "mechanical industrial environment"
+        ],
+        [
+          0.126,
+          "ocean or coastal area"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.126,
+          "a car or automobile vehicle"
+        ],
+        [
+          0.117,
+          "no clear foreground subject"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.15,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.135,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.139,
+          "camera panning or zooming"
+        ],
+        [
+          0.118,
+          "vehicle driving moving quickly"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.117,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.098,
+          "earthy brown tan natural tones"
+        ]
+      ],
+      "production_style": [
+        [
+          0.152,
+          "live action real footage film"
+        ],
+        [
+          0.151,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.125,
+          "dark night or interior lighting"
+        ],
+        [
+          0.111,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 4006,
+    "timestamp": 133.533,
+    "caption": "A camera pans across a dimly lit industrial space, capturing a close-up of vibrant green machinery, with pipes and wires visible in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.123,
+          "mechanical industrial environment"
+        ],
+        [
+          0.101,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.105,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.103,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.14,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.122,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.131,
+          "camera panning or zooming"
+        ],
+        [
+          0.106,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.094,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.084,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.125,
+          "live action real footage film"
+        ],
+        [
+          0.117,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.117,
+          "dark night or interior lighting"
+        ],
+        [
+          0.096,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 4180,
+    "timestamp": 139.333,
+    "caption": "A camera pans across a dimly lit industrial room filled with vibrant green machinery, revealing rows of mechanical gears and pipes or wires in the background.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.133,
+          "mechanical industrial environment"
+        ],
+        [
+          0.116,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.108,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.107,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.139,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.125,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.145,
+          "camera panning or zooming"
+        ],
+        [
+          0.109,
+          "character standing still or idle"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.1,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.091,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.134,
+          "live action real footage film"
+        ],
+        [
+          0.125,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.123,
+          "dark night or interior lighting"
+        ],
+        [
+          0.103,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 4354,
+    "timestamp": 145.133,
+    "caption": "A close-up shot of a complex mechanical system, illuminated by vibrant bright green lights, shows a maze of interlocking gears and machinery surrounded by a tangle of pipes and wires.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.136,
+          "mechanical industrial environment"
+        ],
+        [
+          0.117,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.118,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.112,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.144,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.125,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.134,
+          "camera panning or zooming"
+        ],
+        [
+          0.108,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.108,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.092,
+          "black and white monochrome greyscale"
+        ]
+      ],
+      "production_style": [
+        [
+          0.14,
+          "live action real footage film"
+        ],
+        [
+          0.128,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.118,
+          "dark night or interior lighting"
+        ],
+        [
+          0.11,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 4529,
+    "timestamp": 150.967,
+    "caption": "A close-up camera shot captures a vibrant, green-lit array of intricate mechanical gears and machinery, with pipes and wires visible in the background, in a dark, industrial setting.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.141,
+          "mechanical industrial environment"
+        ],
+        [
+          0.115,
+          "ocean or coastal area"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.122,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.105,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.147,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.13,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.125,
+          "camera panning or zooming"
+        ],
+        [
+          0.099,
+          "object falling or crashing"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.112,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.094,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.115,
+          "live action real footage film"
+        ],
+        [
+          0.11,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.12,
+          "dark night or interior lighting"
+        ],
+        [
+          0.109,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 4703,
+    "timestamp": 156.767,
+    "caption": "A close-up shot of a car is visible in the dimly lit, industrial environment, with vibrant green hues and pipes or wires visible in the background as the camera pans or zooms in.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.121,
+          "mechanical industrial environment"
+        ],
+        [
+          0.114,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.123,
+          "a car or automobile vehicle"
+        ],
+        [
+          0.108,
+          "a fierce dragon or reptile"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.154,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.149,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.144,
+          "camera panning or zooming"
+        ],
+        [
+          0.107,
+          "vehicle driving moving quickly"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.139,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.113,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.138,
+          "low budget amateur footage"
+        ],
+        [
+          0.13,
+          "live action real footage film"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.144,
+          "dark night or interior lighting"
+        ],
+        [
+          0.12,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 4877,
+    "timestamp": 162.567,
+    "caption": "A close-up shot of a complex mechanical system with vibrant green machinery and pipes is visible, partially illuminated by dim interior lighting as the camera pans across the scene.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.132,
+          "mechanical industrial environment"
+        ],
+        [
+          0.107,
+          "ocean or coastal area"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.112,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.111,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.143,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.131,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.126,
+          "camera panning or zooming"
+        ],
+        [
+          0.108,
+          "character standing still or idle"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.097,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.091,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.127,
+          "live action real footage film"
+        ],
+        [
+          0.114,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.123,
+          "dark night or interior lighting"
+        ],
+        [
+          0.107,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 5051,
+    "timestamp": 168.367,
+    "caption": "A close-up camera shot pans over a vibrant, bright, and saturated green industrial machinery setup, featuring interlocking mechanical gears and pipes, amidst the warmth of a sunny daytime atmosphere.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.138,
+          "mechanical industrial environment"
+        ],
+        [
+          0.115,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.121,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.11,
+          "adult human person"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.151,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.132,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.126,
+          "camera panning or zooming"
+        ],
+        [
+          0.103,
+          "character standing still or idle"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.107,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.091,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.126,
+          "live action real footage film"
+        ],
+        [
+          0.119,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.103,
+          "bright daytime sunshine"
+        ],
+        [
+          0.103,
+          "dark night or interior lighting"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 5225,
+    "timestamp": 174.167,
+    "caption": "A close-up camera shot pans over a vibrant, green-lit industrial machine with exposed mechanical gears, pipes, and wires visible in the dimly lit interior.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.128,
+          "mechanical industrial environment"
+        ],
+        [
+          0.108,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.105,
+          "mechanical gears and machinery"
+        ],
+        [
+          0.103,
+          "a car or automobile vehicle"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.141,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.12,
+          "other small animals visible"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.122,
+          "camera panning or zooming"
+        ],
+        [
+          0.102,
+          "character standing still or idle"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.097,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.079,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.125,
+          "live action real footage film"
+        ],
+        [
+          0.118,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.116,
+          "dark night or interior lighting"
+        ],
+        [
+          0.102,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  },
+  {
+    "video_id": "video_worker001",
+    "frame_idx": 5400,
+    "timestamp": 180.0,
+    "caption": "A car is visible in a dimly lit, industrial setting with vibrant green accents, surrounded by pipes and wires, as the camera pans across the scene.",
+    "clip_scores": {
+      "scene_type": [
+        [
+          0.147,
+          "mechanical industrial environment"
+        ],
+        [
+          0.119,
+          "underground cave or tunnel"
+        ]
+      ],
+      "main_subject": [
+        [
+          0.122,
+          "a car or automobile vehicle"
+        ],
+        [
+          0.121,
+          "mechanical gears and machinery"
+        ]
+      ],
+      "secondary_elements": [
+        [
+          0.145,
+          "pipes or tubes or wires"
+        ],
+        [
+          0.136,
+          "glowing lights or sparks"
+        ]
+      ],
+      "action_motion": [
+        [
+          0.146,
+          "camera panning or zooming"
+        ],
+        [
+          0.116,
+          "character standing still or idle"
+        ]
+      ],
+      "color_mood": [
+        [
+          0.108,
+          "vibrant bright saturated green colors"
+        ],
+        [
+          0.098,
+          "colourful rainbow mixed hues"
+        ]
+      ],
+      "production_style": [
+        [
+          0.14,
+          "live action real footage film"
+        ],
+        [
+          0.131,
+          "low budget amateur footage"
+        ]
+      ],
+      "time_of_day": [
+        [
+          0.132,
+          "dark night or interior lighting"
+        ],
+        [
+          0.107,
+          "bright daytime sunshine"
+        ]
+      ]
+    }
+  }
+]
